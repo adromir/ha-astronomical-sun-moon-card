@@ -26,6 +26,14 @@
     "east": "East",
     "south": "South",
     "west": "West",
+    "n_short": "N",
+    "ne_short": "NE",
+    "e_short": "E",
+    "se_short": "SE",
+    "s_short": "S",
+    "sw_short": "SW",
+    "w_short": "W",
+    "nw_short": "NW",
     "active": "active",
     "visibility": "Visibility",
     "today": "Today!",
@@ -35,7 +43,9 @@
     "active_peak_in": "Active (Peak in {days}d)",
     "meteor_shower": "Meteor Shower",
     "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis"
+    "aurora_australis": "Aurora Australis",
+    "pan_left": "Pan Left",
+    "pan_right": "Pan Right"
   },
   "editor": {
     "title": "Card Title",

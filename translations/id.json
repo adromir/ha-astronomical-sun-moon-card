@@ -26,6 +26,14 @@
     "east": "Timur",
     "south": "Selatan",
     "west": "Barat",
+    "n_short": "U",
+    "ne_short": "TL",
+    "e_short": "T",
+    "se_short": "TG",
+    "s_short": "S",
+    "sw_short": "BD",
+    "w_short": "B",
+    "nw_short": "BL",
     "active": "aktif",
     "visibility": "Visibilitas",
     "today": "Hari ini!",
@@ -35,7 +43,9 @@
     "active_peak_in": "Aktif (Puncak dlm {days}h)",
     "meteor_shower": "Hujan Meteor",
     "aurora_borealis": "Aurora Borealis (Cahaya Utara)",
-    "aurora_australis": "Aurora Australis (Cahaya Selatan)"
+    "aurora_australis": "Aurora Australis (Cahaya Selatan)",
+    "pan_left": "Geser ke Kiri",
+    "pan_right": "Geser ke Kanan"
   },
   "editor": {
     "title": "Judul Kartu",

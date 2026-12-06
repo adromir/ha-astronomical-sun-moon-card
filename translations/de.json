@@ -26,6 +26,14 @@
     "east": "Ost",
     "south": "Süd",
     "west": "West",
+    "n_short": "N",
+    "ne_short": "NO",
+    "e_short": "O",
+    "se_short": "SO",
+    "s_short": "S",
+    "sw_short": "SW",
+    "w_short": "W",
+    "nw_short": "NW",
     "active": "aktiv",
     "visibility": "Sichtbarkeit",
     "today": "Heute!",
@@ -35,7 +43,9 @@
     "active_peak_in": "Aktiv (Peak in {days}T)",
     "meteor_shower": "Meteorschauer",
     "aurora_borealis": "Aurora Borealis (Nordlicht)",
-    "aurora_australis": "Aurora Australis (Südlicht)"
+    "aurora_australis": "Aurora Australis (Südlicht)",
+    "pan_left": "Nach links schwenken",
+    "pan_right": "Nach rechts schwenken"
   },
   "editor": {
     "title": "Kartentitel",

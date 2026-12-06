@@ -4,7 +4,7 @@
  * Visualizes real-time celestial trajectories, elevation, azimuth, milestones, and lunar phases.
  * 
  * Author: Adromir (https://github.com/adromir)
- * Version: 1.4.4
+ * Version: 1.4.5
  * License: MIT
  */
 
@@ -1029,7 +1029,7 @@
     const lstDeg = calculateLocalSiderealTime(date, lonDeg);
 
     const planets = [
-      { id: 'venus', color: '#fff9c4', size: 2.8, a: 0.72333, e: 0.00677, M: ((175.738 + 1.60213022 * d) % 360 + 360) % 360 * TO_RAD, L: ((181.980 + 1.60213022 * d) % 360 + 360) % 360 * TO_RAD },
+      { id: 'venus', color: '#fff9c4', size: 3.0, a: 0.72333, e: 0.00677, M: ((50.416 + 1.60213022 * d) % 360 + 360) % 360 * TO_RAD, L: ((181.980 + 1.60213022 * d) % 360 + 360) % 360 * TO_RAD },
       { id: 'mars', color: '#ff7043', size: 2.4, a: 1.52368, e: 0.09340, M: ((19.373 + 0.52402078 * d) % 360 + 360) % 360 * TO_RAD, L: ((355.453 + 0.52402078 * d) % 360 + 360) % 360 * TO_RAD },
       { id: 'jupiter', color: '#ffe082', size: 3.2, a: 5.20260, e: 0.04849, M: ((20.020 + 0.08308530 * d) % 360 + 360) % 360 * TO_RAD, L: ((34.404 + 0.08308530 * d) % 360 + 360) % 360 * TO_RAD }
     ];
@@ -1776,19 +1776,51 @@
         });
 
         if (showConstellations) {
+          const placedBoxes = [];
+          const candidates = [];
           Object.values(CONSTELLATIONS_CONFIG).forEach(c => {
-            // Compute horizontal coordinates for constellation center
             const horiz = equatorialToHorizontal(c.ra, c.dec, lstDeg, lat);
-            // Constellation must be above horizon (e.g. Crux Dec -60° is always alt < 0 in Central Europe)
             if (horiz.alt <= 0) return;
-
-            // Project astronomical center to observer dome
             const pt = projectToDome(horiz.alt, horiz.az, heading);
-            if (!pt) return;
+            if (!pt || pt.y >= horizonY - 4) return;
+            let minDx = 0, maxDx = 0, minDy = 0, maxDy = 0;
+            c.stars.forEach(s => {
+              if (s.dx < minDx) minDx = s.dx;
+              if (s.dx > maxDx) maxDx = s.dx;
+              if (s.dy < minDy) minDy = s.dy;
+              if (s.dy > maxDy) maxDy = s.dy;
+            });
+            candidates.push({ c, alt: horiz.alt, pt, minDx, maxDx, minDy, maxDy });
+          });
 
-            const cx = pt.x;
-            const cy = pt.y;
-            if (cy >= horizonY - 4) return;
+          // Prioritize higher-altitude constellations so prominent asterisms never get displaced
+          candidates.sort((a, b) => b.alt - a.alt);
+
+          const shifts = [[0, 0], [14, 0], [-14, 0], [0, -12], [0, 12], [24, 0], [-24, 0]];
+          candidates.forEach(({ c, pt, minDx, maxDx, minDy, maxDy }) => {
+            let chosen = null;
+            for (const [ox, oy] of shifts) {
+              const cx = pt.x + ox;
+              const cy = pt.y + oy;
+              const box = {
+                minX: cx + minDx - 5,
+                maxX: cx + maxDx + 5,
+                minY: cy + minDy - 5,
+                maxY: cy + maxDy + 5
+              };
+              if (box.minX < -10 || box.maxX > 490 || box.minY < -10 || box.maxY > horizonY + 14) continue;
+              const collides = placedBoxes.some(b =>
+                box.minX < b.maxX && box.maxX > b.minX && box.minY < b.maxY && box.maxY > b.minY
+              );
+              if (!collides) {
+                chosen = { cx, cy, box };
+                break;
+              }
+            }
+            if (!chosen) return;
+            placedBoxes.push(chosen.box);
+            const cx = chosen.cx;
+            const cy = chosen.cy;
 
             // Render iconic constellation connecting lines
             if (showConstLines && c.lines) {
@@ -3152,7 +3184,7 @@
   });
 
   console.info(
-    '%c ASTRONOMICAL-SUN-MOON-CARD %c v1.4.4 ',
+    '%c ASTRONOMICAL-SUN-MOON-CARD %c v1.4.5 ',
     'color: white; background: #0c1222; font-weight: 700; border-radius: 3px 0 0 3px;',
     'color: white; background: #ff9800; font-weight: 700; border-radius: 0 3px 3px 0;'
   );

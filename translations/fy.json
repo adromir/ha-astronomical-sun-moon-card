@@ -1,30 +1,30 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
+    "title": "Astronomyske sinne en moanne",
+    "view_both": "Beide",
+    "view_sun": "Sinne",
+    "view_moon": "Moanne",
     "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
+    "solar_noon": "Sinnemiddei",
     "sunset": "Sunset",
     "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
+    "azimuth_direction": "Azimut / Rjochting",
     "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
+    "above_horizon": "Boppe hoarizon",
+    "below_horizon": "Under hoarizon",
+    "daylight_remaining": "Deiljocht bliuwt",
+    "illumination": "Ferljochting",
+    "illuminated": "Ferljochte",
     "moon_age": "Moon Age",
-    "days": "days",
+    "days": "dagen",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
+    "days_old": "dagen leeftyd",
+    "next_full_moon": "Folgjende Folle moanne",
+    "full_moon_in": "Folle moanne yn",
+    "new_moon_in": "Nije moanne yn",
+    "north": "Noard",
     "east": "East",
-    "south": "South",
+    "south": "Súd",
     "west": "West",
     "n_short": "N",
     "ne_short": "NE",
@@ -34,58 +34,62 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
+    "active": "aktyf",
+    "visibility": "Sichtberens",
+    "today": "Hjoed!",
+    "in_days": "yn {days} dagen",
+    "peak_today": "Peak hjoed!",
+    "peak_in_days": "Piek yn 17d {days}",
+    "active_peak_in": "Aktyf (Pyk yn 17d) {days}",
+    "meteor_shower": "Meteor Show",
     "aurora_borealis": "Aurora Borealis",
     "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "pan_left": "Pan lofts",
+    "pan_right": "Pan rjochts",
+    "days_one": "dei",
+    "in_days_one": "yn {days} dei",
+    "full_moon_in_one": "Folle moanne yn {days} dei",
+    "full_moon_in_other": "Folle moanne yn {days} dagen"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
+    "title": "Kaarttitel",
+    "placeholder_title": "Astronomyske sinne en moanne",
     "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
+    "moon_entity": "Moon Entity (opsjoneel)",
     "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
+    "moon_texture": "Moon Texture URL (ynboude / 'gjin' foar vector)",
+    "sun_texture": "Sun Texture URL (ynboude / 'gjin' foar vector)",
+    "earth_texture": "Earth Horizon Texture URL (ynboude / 'gjin' foar vector)",
+    "default_view": "Standert View",
+    "view_both_combined": "Beide (Sinne & Moanne)",
+    "view_sun_only": "Allinnich sinne",
     "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
+    "show_view_switcher": "Lit View Switcher sjen",
+    "show_heading_switcher": "Heading Switcher sjen litte",
+    "default_heading": "Standert werjeftekop (0° noard, 180° súd)",
+    "show_milestones": "Mylpalen sjen litte (opkomme/set)",
     "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
+    "show_constellations": "Projekt Real Constellations",
     "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
+    "show_astronomical_events": "Astronomyske Eveneminten Ribbon",
+    "show_aurora": "Toane Auroras (Noard-/Súderljocht)",
     "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "aurora_entity": "Aurora Entity (opsjoneel / auto)"
   },
   "phases": {
-    "new_moon": "New Moon",
+    "new_moon": "Nije moanne",
     "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
+    "first_quarter": "Earste kertier",
     "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
+    "full_moon": "Folle moanne",
     "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
+    "last_quarter": "Lêste kertier",
     "waning_crescent": "Waning Crescent"
   },
   "constellations": {
     "ursa_major": {
       "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "label": "Grutte Dipper"
     },
     "ursa_minor": {
       "title": "Little Dipper & Polaris",
@@ -104,8 +108,8 @@
       "label": "Summer Triangle"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Taurus en Pleiades (Sân Sisters)",
+      "label": "Stier en Pleiades"
     },
     "gemini": {
       "title": "Gemini",
@@ -124,8 +128,8 @@
       "label": "Pegasus"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Súdlik Krús (Crux)",
+      "label": "Súdlik Krús"
     }
   },
   "planets": {
@@ -138,44 +142,44 @@
       "label": "Jupiter"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
+      "title": "Mars (Reade Planeet)",
       "label": "Mars"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
+    "march_equinox": "Maart Equinox",
     "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "september_equinox": "Septimber Equinox",
+    "december_solstice": "Desimber Solstice"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
+    "quadrantids": "Kwadrantiden",
     "lyrids": "Lyrids",
     "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
+    "perseids": "Perseiden",
+    "orionids": "Orioniden",
     "leonids": "Leonids",
-    "geminids": "Geminids",
+    "geminids": "Geminiden",
     "ursids": "Ursids"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
+      "total_solar": "Totale Solar Eclipse",
       "partial_lunar": "Partial Lunar Eclipse",
       "annular_solar": "Annular Solar Eclipse",
       "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_lunar_new_year": "Totale Lunar Eclipse (Nijjier)",
+      "total_lunar": "Totale Lunar Eclipse"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Europa / Grienlân / Spanje",
+      "pacific_americas_europe": "Stille Oseaan / Amearika / Jeropa",
+      "south_america_antarctica": "Súd-Amearika / Antarktika",
+      "mediterranean_north_africa_egypt": "Middellânske See / Noard-Afrika / Egypte",
+      "globally_visible": "Globaal sichtber",
+      "australia_new_zealand": "Austraalje / Nij-Seelân",
+      "europe_africa_asia": "Europa / Afrika / Azië",
+      "americas_europe_africa": "Amearika / Jeropa / Afrika"
     }
   }
 }

@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "Astronomsko sunce i mjesec",
+    "view_both": "oboje",
+    "view_sun": "sunce",
+    "view_moon": "Mjesec",
+    "sunrise": "izlazak sunca",
+    "solar_noon": "Sunčevo podne",
+    "sunset": "Zalazak sunca",
+    "sun_elevation": "Nadmorska visina Sunca",
+    "azimuth_direction": "Azimut / Smjer",
+    "heading": "Naslov",
+    "above_horizon": "Iznad horizonta",
+    "below_horizon": "Ispod horizonta",
+    "daylight_remaining": "Preostala dnevna svjetlost",
+    "illumination": "Osvjetljenje",
+    "illuminated": "Osvijetljen",
+    "moon_age": "Mjesečevo doba",
+    "days": "dana",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "dana starosti",
+    "next_full_moon": "Sljedeći pun mjesec",
+    "full_moon_in": "Pun mjesec unutra",
+    "new_moon_in": "Mladi mjesec unutra",
+    "north": "Sjever",
+    "east": "istok",
+    "south": "Jug",
+    "west": "zapad",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
+    "active": "aktivan",
+    "visibility": "Vidljivost",
+    "today": "Danas!",
+    "in_days": "za {days} dana",
+    "peak_today": "Vrhunac danas!",
+    "peak_in_days": "Vrhunac u 17d {days}",
+    "active_peak_in": "Aktivan (vrhunac u {days} dana)",
+    "meteor_shower": "Kiša meteora",
     "aurora_borealis": "Aurora Borealis",
     "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "pan_left": "Pan lijevo",
+    "pan_right": "Pan desno",
+    "days_one": "dan",
+    "in_days_one": "za {days} dan",
+    "full_moon_in_one": "Pun mjesec za {days} dan",
+    "full_moon_in_other": "Pun mjesec za {days} dana"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
+    "title": "Naslov kartice",
+    "placeholder_title": "Astronomsko sunce i mjesec",
+    "sun_entity": "Sunčev entitet",
+    "moon_entity": "Mjesečev entitet (izborno)",
     "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
+    "moon_texture": "URL mjesečeve teksture (ugrađeno / 'nema' za vektor)",
+    "sun_texture": "URL teksture sunca (ugrađeno / 'nema' za vektor)",
+    "earth_texture": "URL teksture Earth Horizon (ugrađeno / 'nema' za vektor)",
+    "default_view": "Zadani prikaz",
+    "view_both_combined": "Oba (Sunce i Mjesec)",
+    "view_sun_only": "Samo sunce",
+    "view_moon_only": "Samo Mjesec",
+    "show_view_switcher": "Prikaži izmjenjivač prikaza",
+    "show_heading_switcher": "Prikaži izmjenjivač naslova",
+    "default_heading": "Zadani smjer gledanja (0° sjeverno, 180° južno)",
+    "show_milestones": "Prikaži prekretnice (uspon/zalazak)",
     "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "show_constellations": "Projekt Real Constellations",
+    "show_constellation_lines": "Konstelacijske linije",
+    "show_astronomical_events": "Vrpca astronomskih događaja",
+    "show_aurora": "Prikaži Aurore (sjeverno/južno svjetlo)",
+    "aurora_demo_mode": "Demo način rada Aurora (test)",
+    "aurora_entity": "Entitet Aurora (izborno/automatski)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
+    "new_moon": "mladi mjesec",
+    "waxing_crescent": "Rastući polumjesec",
+    "first_quarter": "Prva četvrtina",
     "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "full_moon": "Pun Mjesec",
+    "waning_gibbous": "Opadajući Gibbous",
+    "last_quarter": "Posljednja četvrtina",
+    "waning_crescent": "Opadajući polumjesec"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Veliki medvjed (Ursa Major)",
+      "label": "Veliki Medvjed"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "Mali medvjed & Polaris",
+      "label": "Mali medvjed"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "Kasiopeja",
+      "label": "Kasiopeja"
     },
     "orion": {
-      "title": "Orion Constellation",
+      "title": "Zviježđe Orion",
       "label": "Orion"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Ljetni trokut & Labud",
+      "label": "Ljetni trokut"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Bik i Plejade (sedam sestara)",
+      "label": "Bik & Plejade"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "Blizanci",
+      "label": "Blizanci"
     },
     "leo": {
       "title": "Leo",
       "label": "Leo"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "Veliki pas (Sirius)",
+      "label": "Sirijus (Canis Major)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "Pegaz",
+      "label": "Pegaz"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Južni križ (Crux)",
+      "label": "Južni križ"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "Venera (Večernja zvijezda)",
+      "label": "Venera"
     },
     "jupiter": {
       "title": "Jupiter",
       "label": "Jupiter"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
+      "title": "Mars (Crveni planet)",
       "label": "Mars"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "ožujski ekvinocij",
+    "june_solstice": "Lipanjski solsticij",
+    "september_equinox": "Rujanski ekvinocij",
+    "december_solstice": "Prosinački solsticij"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
+    "quadrantids": "Kvadrantidi",
+    "lyrids": "Liridi",
     "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "perseids": "Perzeidi",
+    "orionids": "Orionidi",
+    "leonids": "Leonide",
+    "geminids": "Geminidi",
+    "ursids": "Ursidi"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Potpuna pomrčina Sunca",
+      "partial_lunar": "Djelomična pomrčina Mjeseca",
+      "annular_solar": "Prstenasta pomrčina Sunca",
+      "great_total_solar": "Velika potpuna pomrčina Sunca",
+      "total_lunar_new_year": "Potpuna pomrčina Mjeseca (Nova godina)",
+      "total_lunar": "Potpuna pomrčina Mjeseca"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Europa / Grenland / Španjolska",
+      "pacific_americas_europe": "Pacifik / Amerika / Europa",
+      "south_america_antarctica": "Južna Amerika / Antarktik",
+      "mediterranean_north_africa_egypt": "Mediteran / Sjeverna Afrika / Egipat",
+      "globally_visible": "Globalno vidljiv",
+      "australia_new_zealand": "Australija / Novi Zeland",
+      "europe_africa_asia": "Europa / Afrika / Azija",
+      "americas_europe_africa": "Amerika / Europa / Afrika"
     }
   }
 }

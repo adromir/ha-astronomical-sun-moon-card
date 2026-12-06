@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "Astronomické Slunce a Měsíc",
+    "view_both": "Obojí",
+    "view_sun": "Slunce",
+    "view_moon": "Měsíc",
+    "sunrise": "Východ slunce",
+    "solar_noon": "Sluneční poledne",
+    "sunset": "Západ slunce",
+    "sun_elevation": "Nadmořská výška slunce",
+    "azimuth_direction": "Azimut / Směr",
+    "heading": "Směr",
+    "above_horizon": "Nad horizontem",
+    "below_horizon": "Pod horizontem",
+    "daylight_remaining": "Zbývá denní světlo",
+    "illumination": "Osvětlení",
+    "illuminated": "Osvětlené",
+    "moon_age": "Měsíční věk",
+    "days": "dní",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "dnů věku",
+    "next_full_moon": "Příští úplněk",
+    "full_moon_in": "Úplněk dovnitř",
+    "new_moon_in": "Nový měsíc v",
+    "north": "Sever",
+    "east": "východní",
+    "south": "Jih",
+    "west": "Západ",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,82 +34,86 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
+    "active": "aktivní",
+    "visibility": "Viditelnost",
+    "today": "Dnes!",
+    "in_days": "za {days} dní",
+    "peak_today": "Dnes vrchol!",
+    "peak_in_days": "Vrchol za 17d {days}",
+    "active_peak_in": "Aktivní (vrchol za {days} d)",
+    "meteor_shower": "Meteorický roj",
     "aurora_borealis": "Aurora Borealis",
     "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "pan_left": "Pan vlevo",
+    "pan_right": "Posun doprava",
+    "days_one": "den",
+    "in_days_one": "za {days} den",
+    "full_moon_in_one": "Úplněk za {days} den",
+    "full_moon_in_other": "Úplněk za {days} dní"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
+    "title": "Název karty",
+    "placeholder_title": "Astronomické Slunce a Měsíc",
+    "sun_entity": "Sluneční entita",
+    "moon_entity": "Entita Měsíce (volitelné)",
     "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "moon_texture": "Adresa URL textury měsíce (vestavěná / „žádná“ pro vektor)",
+    "sun_texture": "Adresa URL textury Sun (vestavěná / „žádná“ pro vektor)",
+    "earth_texture": "Adresa URL textury Earth Horizon (vestavěná / „žádná“ pro vektor)",
+    "default_view": "Výchozí zobrazení",
+    "view_both_combined": "Obojí (Slunce a Měsíc)",
+    "view_sun_only": "Pouze Slunce",
+    "view_moon_only": "Pouze Měsíc",
+    "show_view_switcher": "Zobrazit přepínač zobrazení",
+    "show_heading_switcher": "Zobrazit přepínač nadpisů",
+    "default_heading": "Výchozí směr zobrazení (0° severně, 180° jih)",
+    "show_milestones": "Zobrazit milníky (vzestup/nastavení)",
+    "show_stars": "Zobrazit noční hvězdy",
+    "show_constellations": "Projekt Real Constelations",
+    "show_constellation_lines": "Čáry souhvězdí",
+    "show_astronomical_events": "Astronomické události stuha",
+    "show_aurora": "Zobrazit polární záři (severní / jižní světla)",
+    "aurora_demo_mode": "Demo režim Aurora (test)",
+    "aurora_entity": "Entita polární záře (volitelné / automatické)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "Nový měsíc",
+    "waxing_crescent": "Dorůstající půlměsíc",
+    "first_quarter": "První čtvrtletí",
+    "waxing_gibbous": "Voskování Gibbous",
+    "full_moon": "Úplněk",
+    "waning_gibbous": "Ubývající Gibbous",
+    "last_quarter": "Poslední čtvrtletí",
+    "waning_crescent": "Ubývající půlměsíc"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Velký vůz (Ursa Major)",
+      "label": "Velký vůz"
     },
     "ursa_minor": {
       "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "label": "Malý Dipper"
     },
     "cassiopeia": {
       "title": "Cassiopeia",
       "label": "Cassiopeia"
     },
     "orion": {
-      "title": "Orion Constellation",
+      "title": "Souhvězdí Orion",
       "label": "Orion"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Letní trojúhelník a Cygnus",
+      "label": "Letní trojúhelník"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Býci a Plejády (Sedm sester)",
+      "label": "Býk a Plejády"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "Blíženci",
+      "label": "Blíženci"
     },
     "leo": {
       "title": "Leo",
@@ -124,58 +128,58 @@
       "label": "Pegasus"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Jižní kříž (Crux)",
+      "label": "Jižní kříž"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "Venuše (Večernice)",
+      "label": "Venuše"
     },
     "jupiter": {
       "title": "Jupiter",
       "label": "Jupiter"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
+      "title": "Mars (Rudá planeta)",
       "label": "Mars"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Březnová rovnodennost",
+    "june_solstice": "Červnový slunovrat",
+    "september_equinox": "Září rovnodennost",
+    "december_solstice": "Prosincový slunovrat"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
+    "quadrantids": "Kvadrantidy",
+    "lyrids": "Lyridy",
     "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "perseids": "Perseidy",
+    "orionids": "Orionidy",
+    "leonids": "Leonidy",
+    "geminids": "Geminidy",
+    "ursids": "Ursidy"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Úplné zatmění Slunce",
+      "partial_lunar": "Částečné zatmění Měsíce",
+      "annular_solar": "Prstencové zatmění Slunce",
+      "great_total_solar": "Velké úplné zatmění Slunce",
+      "total_lunar_new_year": "Úplné zatmění Měsíce (Nový rok)",
+      "total_lunar": "Úplné zatmění Měsíce"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Evropa / Grónsko / Španělsko",
+      "pacific_americas_europe": "Tichomoří / Amerika / Evropa",
+      "south_america_antarctica": "Jižní Amerika / Antarktida",
+      "mediterranean_north_africa_egypt": "Středomoří / severní Afrika / Egypt",
+      "globally_visible": "Globálně viditelné",
+      "australia_new_zealand": "Austrálie / Nový Zéland",
+      "europe_africa_asia": "Evropa / Afrika / Asie",
+      "americas_europe_africa": "Amerika / Evropa / Afrika"
     }
   }
 }

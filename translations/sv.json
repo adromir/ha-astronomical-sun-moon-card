@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "Astronomisk sol och måne",
+    "view_both": "Båda",
+    "view_sun": "Sol",
+    "view_moon": "Månen",
+    "sunrise": "Soluppgång",
+    "solar_noon": "Solar middag",
+    "sunset": "Solnedgång",
+    "sun_elevation": "Solhöjd",
+    "azimuth_direction": "Azimuth / Riktning",
+    "heading": "Rubrik",
+    "above_horizon": "Ovanför horisonten",
+    "below_horizon": "Nedanför horisonten",
+    "daylight_remaining": "Dagsljus kvar",
+    "illumination": "Belysning",
+    "illuminated": "Upplyst",
+    "moon_age": "Månåldern",
+    "days": "dagar",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "dagars ålder",
+    "next_full_moon": "Nästa fullmåne",
+    "full_moon_in": "Fullmåne in",
+    "new_moon_in": "Nymåne in",
+    "north": "Norr",
+    "east": "Öst",
+    "south": "Söder",
+    "west": "Väst",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,53 +34,57 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
+    "active": "aktiv",
+    "visibility": "Synlighet",
+    "today": "Idag!",
+    "in_days": "på {days} dagar",
+    "peak_today": "Toppen idag!",
+    "peak_in_days": "Toppen om 17d {days}",
+    "active_peak_in": "Aktiv (peak i 17d) {days}",
+    "meteor_shower": "Meteorregn",
     "aurora_borealis": "Aurora Borealis",
     "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "pan_left": "Pan till vänster",
+    "pan_right": "Panorera höger",
+    "days_one": "dag",
+    "in_days_one": "på {days} dag",
+    "full_moon_in_one": "Fullmåne om {days} dag",
+    "full_moon_in_other": "Fullmåne om {days} dagar"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
+    "title": "Korttitel",
+    "placeholder_title": "Astronomisk sol och måne",
     "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
+    "moon_entity": "Moon Entity (valfritt)",
     "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
+    "moon_texture": "Moon Texture URL (inbyggd / \"ingen\" för vektor)",
+    "sun_texture": "Sun Texture URL (inbyggd / \"ingen\" för vektor)",
+    "earth_texture": "Earth Horizon Texture URL (inbyggd / \"ingen\" för vektor)",
+    "default_view": "Standardvy",
+    "view_both_combined": "Båda (sol och måne)",
+    "view_sun_only": "Endast sol",
+    "view_moon_only": "Endast månen",
+    "show_view_switcher": "Visa View Switcher",
+    "show_heading_switcher": "Visa kursväxling",
+    "default_heading": "Standard visningsriktning (0° nord, 180° syd)",
+    "show_milestones": "Visa milstolpar (stiga/sänka)",
     "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
+    "show_constellations": "Projekt Real Constellations",
+    "show_constellation_lines": "Konstellationslinjer",
+    "show_astronomical_events": "Band för astronomiska händelser",
+    "show_aurora": "Visa norrsken (norr-/södersken)",
     "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "aurora_entity": "Aurora Entity (valfritt / auto)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "Nymåne",
+    "waxing_crescent": "Vaxande Crescent",
+    "first_quarter": "Första kvartalet",
+    "waxing_gibbous": "Vaxande Gibbous",
+    "full_moon": "Fullmåne",
+    "waning_gibbous": "Avtagande Gibbous",
+    "last_quarter": "Sista kvartalet",
+    "waning_crescent": "Avtagande halvmåne"
   },
   "constellations": {
     "ursa_major": {
@@ -89,27 +93,27 @@
     },
     "ursa_minor": {
       "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "label": "Lilla Dipper"
     },
     "cassiopeia": {
       "title": "Cassiopeia",
       "label": "Cassiopeia"
     },
     "orion": {
-      "title": "Orion Constellation",
+      "title": "Orion konstellation",
       "label": "Orion"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Sommartriangel & Cygnus",
+      "label": "Sommartriangeln"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Oxen och plejaderna (sju systrar)",
+      "label": "Oxen och Plejaderna"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "Tvillingarna",
+      "label": "Tvillingarna"
     },
     "leo": {
       "title": "Leo",
@@ -124,13 +128,13 @@
       "label": "Pegasus"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Södra korset (Crux)",
+      "label": "Södra korset"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
+      "title": "Venus (aftonstjärna)",
       "label": "Venus"
     },
     "jupiter": {
@@ -138,44 +142,44 @@
       "label": "Jupiter"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
+      "title": "Mars (röd planet)",
       "label": "Mars"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Mars dagjämning",
+    "june_solstice": "juni solståndet",
+    "september_equinox": "Septemberdagjämning",
+    "december_solstice": "December solståndet"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
+    "quadrantids": "Kvadrantider",
     "lyrids": "Lyrids",
     "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
+    "perseids": "Perseider",
+    "orionids": "Orionider",
+    "leonids": "Leonider",
+    "geminids": "Tvillingarna",
     "ursids": "Ursids"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Total solförmörkelse",
+      "partial_lunar": "Partiell månförmörkelse",
+      "annular_solar": "Ringformig solförmörkelse",
+      "great_total_solar": "Stor total solförmörkelse",
+      "total_lunar_new_year": "Total månförmörkelse (nyår)",
+      "total_lunar": "Total månförmörkelse"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Europa / Grönland / Spanien",
+      "pacific_americas_europe": "Stilla havet / Amerika / Europa",
+      "south_america_antarctica": "Sydamerika / Antarktis",
+      "mediterranean_north_africa_egypt": "Medelhavet / Nordafrika / Egypten",
+      "globally_visible": "Globalt synligt",
+      "australia_new_zealand": "Australien / Nya Zeeland",
+      "europe_africa_asia": "Europa / Afrika / Asien",
+      "americas_europe_africa": "Amerika / Europa / Afrika"
     }
   }
 }

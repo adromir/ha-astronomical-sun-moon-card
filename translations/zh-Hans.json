@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "天文太阳和月亮",
+    "view_both": "两者都",
+    "view_sun": "太阳",
+    "view_moon": "月亮",
+    "sunrise": "日出",
+    "solar_noon": "太阳正午",
+    "sunset": "日落",
+    "sun_elevation": "太阳高度角",
+    "azimuth_direction": "方位角/方向",
+    "heading": "标题",
+    "above_horizon": "地平线之上",
+    "below_horizon": "地平线以下",
+    "daylight_remaining": "剩余日照时间",
+    "illumination": "照明",
+    "illuminated": "发光",
+    "moon_age": "月球时代",
+    "days": "天",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "天龄",
+    "next_full_moon": "下一个满月",
+    "full_moon_in": "满月在",
+    "new_moon_in": "新月在",
+    "north": "北",
+    "east": "东",
+    "south": "南",
+    "west": "西",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "active": "活跃的",
+    "visibility": "能见度",
+    "today": "今天！",
+    "in_days": "17天内 {days}",
+    "peak_today": "今日高峰！",
+    "peak_in_days": "17天达到峰值 {days}",
+    "active_peak_in": "活跃（17天达到峰值） {days}",
+    "meteor_shower": "流星雨",
+    "aurora_borealis": "北极光",
+    "aurora_australis": "澳大利亚极光",
+    "pan_left": "向左平移",
+    "pan_right": "向右平移",
+    "days_one": "日",
+    "in_days_one": "{days} 天内",
+    "full_moon_in_one": "{days} 天后满月",
+    "full_moon_in_other": "17天后满月 {days}"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "卡牌名称",
+    "placeholder_title": "天文太阳和月亮",
+    "sun_entity": "太阳实体",
+    "moon_entity": "月亮实体（可选）",
+    "placeholder_moon_entity": "传感器.月相（自动）",
+    "moon_texture": "月球纹理 URL（内置/矢量为“无”）",
+    "sun_texture": "太阳纹理 URL（内置/矢量为“无”）",
+    "earth_texture": "地球地平线纹理 URL（内置/矢量为“无”）",
+    "default_view": "默认视图",
+    "view_both_combined": "两者（太阳和月亮）",
+    "view_sun_only": "仅限阳光",
+    "view_moon_only": "仅月球",
+    "show_view_switcher": "显示视图切换器",
+    "show_heading_switcher": "显示标题切换器",
+    "default_heading": "默认观看方向（北纬 0°，南纬 180°）",
+    "show_milestones": "显示里程碑（上升/下降）",
+    "show_stars": "显示夜晚的星星",
+    "show_constellations": "真实星座计划",
+    "show_constellation_lines": "星座线",
+    "show_astronomical_events": "天文事件丝带",
+    "show_aurora": "显示极光（北极光/南极光）",
+    "aurora_demo_mode": "Aurora 演示模式（测试）",
+    "aurora_entity": "Aurora 实体（可选/自动）"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "新月",
+    "waxing_crescent": "打蜡新月形",
+    "first_quarter": "第一季度",
+    "waxing_gibbous": "打蜡凸凸",
+    "full_moon": "满月",
+    "waning_gibbous": "渐亏凸月",
+    "last_quarter": "上季度",
+    "waning_crescent": "渐亏新月"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "北斗七星（大熊座）",
+      "label": "北斗七星"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "小北斗星和北极星",
+      "label": "小北斗星"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "仙后座",
+      "label": "仙后座"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "猎户星座",
+      "label": "猎户座"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "夏季大三角和天鹅座",
+      "label": "夏季大三角"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "金牛座和昴宿星团（七姐妹）",
+      "label": "金牛座和昴宿星团"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "双子座",
+      "label": "双子座"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "狮子座",
+      "label": "狮子座"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "大犬座（天狼星）",
+      "label": "天狼星（大犬座）"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "飞马座",
+      "label": "飞马座"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "南十字星 (Crux)",
+      "label": "南十字星"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "金星（黄昏之星）",
+      "label": "金星"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "木星",
+      "label": "木星"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "火星（红色星球）",
+      "label": "火星"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "三月春分",
+    "june_solstice": "六月至日",
+    "september_equinox": "九月春分",
+    "december_solstice": "十二月至日"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
-    "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "quadrantids": "象限座流星雨",
+    "lyrids": "天琴座流星雨",
+    "eta_aquariids": "宝瓶座 eta 流星雨",
+    "perseids": "英仙座流星雨",
+    "orionids": "猎户座流星雨",
+    "leonids": "狮子座流星雨",
+    "geminids": "双子座流星雨",
+    "ursids": "小熊科动物"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "日全食",
+      "partial_lunar": "月偏食",
+      "annular_solar": "日环食",
+      "great_total_solar": "伟大的日全食",
+      "total_lunar_new_year": "月全食（新年）",
+      "total_lunar": "月全食"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "欧洲 / 格陵兰岛 / 西班牙",
+      "pacific_americas_europe": "太平洋/美洲/欧洲",
+      "south_america_antarctica": "南美洲/南极洲",
+      "mediterranean_north_africa_egypt": "地中海/北非/埃及",
+      "globally_visible": "全球可见",
+      "australia_new_zealand": "澳大利亚/新西兰",
+      "europe_africa_asia": "欧洲/非洲/亚洲",
+      "americas_europe_africa": "美洲/欧洲/非洲"
     }
   }
 }

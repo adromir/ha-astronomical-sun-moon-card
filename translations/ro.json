@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "Soare și Lună Astronomic",
+    "view_both": "ambele",
+    "view_sun": "soare",
+    "view_moon": "Luna",
+    "sunrise": "Răsărit",
+    "solar_noon": "Amiază solară",
+    "sunset": "Apus de soare",
+    "sun_elevation": "Elevația Soarelui",
+    "azimuth_direction": "Azimut / Direcție",
+    "heading": "Titlu",
+    "above_horizon": "Deasupra orizontului",
+    "below_horizon": "Sub orizont",
+    "daylight_remaining": "Lumina zilei rămase",
+    "illumination": "Iluminare",
+    "illuminated": "Iluminat",
+    "moon_age": "Epoca Lunii",
+    "days": "zile",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "vârsta de zile",
+    "next_full_moon": "Următoarea lună plină",
+    "full_moon_in": "Luna plina in",
+    "new_moon_in": "Lună nouă în",
+    "north": "la nord",
+    "east": "est",
+    "south": "Sud",
+    "west": "Vest",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,86 +34,90 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
+    "active": "activ",
+    "visibility": "Vizibilitate",
+    "today": "Astăzi!",
+    "in_days": "in {days} zile",
+    "peak_today": "Culmea azi!",
+    "peak_in_days": "Vârful în 17d {days}",
+    "active_peak_in": "Activ (Vârf în {days} zile)",
+    "meteor_shower": "Ploaia de meteori",
+    "aurora_borealis": "Aurora Boreale",
     "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "pan_left": "Pana la stânga",
+    "pan_right": "Pan dreapta",
+    "days_one": "zi",
+    "in_days_one": "in {days} zi",
+    "full_moon_in_one": "Luna plina intr-o zi {days}",
+    "full_moon_in_other": "Lună plină în {days} zile"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
+    "title": "Titlul cardului",
+    "placeholder_title": "Soare și Lună Astronomic",
+    "sun_entity": "Entitatea Soarelui",
+    "moon_entity": "Entitate lunară (opțional)",
+    "placeholder_moon_entity": "senzor.moon_phase (auto)",
+    "moon_texture": "Adresa URL a texturii lunii (încorporată / „niciuna” pentru vector)",
+    "sun_texture": "Sun Texture URL (încorporat / „niciunul” pentru vector)",
+    "earth_texture": "Adresa URL a texturii Earth Horizon (încorporată / „niciuna” pentru vector)",
+    "default_view": "Vizualizare implicită",
+    "view_both_combined": "Ambele (Soare și Lună)",
+    "view_sun_only": "Numai Soarele",
+    "view_moon_only": "Numai Luna",
+    "show_view_switcher": "Afișați comutatorul de vizualizare",
+    "show_heading_switcher": "Afișați comutatorul de titluri",
+    "default_heading": "Direcție de vizualizare implicită (0° nord, 180° sud)",
+    "show_milestones": "Afișați reperele (Rise/Set)",
     "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "show_constellations": "Proiectul Constelații Reale",
+    "show_constellation_lines": "Liniile Constelației",
+    "show_astronomical_events": "Panglică de evenimente astronomice",
+    "show_aurora": "Afișați aurore (luminile nordice/sudice)",
+    "aurora_demo_mode": "Modul Demo Aurora (Test)",
+    "aurora_entity": "Aurora Entity (opțional / automat)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
+    "new_moon": "Lună Nouă",
+    "waxing_crescent": "Semiluna în ceară",
+    "first_quarter": "Primul trimestru",
+    "waxing_gibbous": "Gibos în ceară",
+    "full_moon": "Lună Plină",
     "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "last_quarter": "Ultimul trimestru",
+    "waning_crescent": "Semiluna în scădere"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Ursa Mare (Ursa Major)",
+      "label": "Carul Mare"
     },
     "ursa_minor": {
       "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "label": "Carul Mic"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "Casiopea",
+      "label": "Casiopea"
     },
     "orion": {
-      "title": "Orion Constellation",
+      "title": "Constelația Orion",
       "label": "Orion"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Triunghiul de vară și Cygnus",
+      "label": "Triunghiul de vară"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Taur și Pleiade (Șapte surori)",
+      "label": "Taur și Pleiade"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "Gemeni",
+      "label": "Gemeni"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "Leu",
+      "label": "Leu"
     },
     "canis_major": {
       "title": "Canis Major (Sirius)",
@@ -124,13 +128,13 @@
       "label": "Pegasus"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Crucea de Sud (Cruce)",
+      "label": "Crucea de Sud"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
+      "title": "Venus (Steaua Serii)",
       "label": "Venus"
     },
     "jupiter": {
@@ -138,44 +142,44 @@
       "label": "Jupiter"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "Marte (planeta rosie)",
+      "label": "Marte"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Echinocțiul din martie",
+    "june_solstice": "Solstițiul de iunie",
+    "september_equinox": "Echinocțiul din septembrie",
+    "december_solstice": "Solstițiul de decembrie"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
+    "quadrantids": "Padrantide",
+    "lyrids": "Liride",
     "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
+    "perseids": "Perseidele",
+    "orionids": "Orionidele",
+    "leonids": "Leonidele",
+    "geminids": "Geminide",
     "ursids": "Ursids"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Eclipsa totala de soare",
+      "partial_lunar": "Eclipsa parțială de lună",
+      "annular_solar": "Eclipsa de Soare Inelara",
+      "great_total_solar": "Marea Eclipsă Totală de Soare",
+      "total_lunar_new_year": "Eclipsa totala de luna (Anul Nou)",
+      "total_lunar": "Eclipsa totala de luna"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Europa / Groenlanda / Spania",
+      "pacific_americas_europe": "Pacific / America / Europa",
+      "south_america_antarctica": "America de Sud / Antarctica",
+      "mediterranean_north_africa_egypt": "Mediterana / Africa de Nord / Egipt",
+      "globally_visible": "Vizibil la nivel global",
+      "australia_new_zealand": "Australia/Noua Zeelandă",
+      "europe_africa_asia": "Europa / Africa / Asia",
+      "americas_europe_africa": "America / Europa / Africa"
     }
   }
 }

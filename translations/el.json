@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
-    "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "title": "Αστρονομικός Ήλιος & Σελήνη",
+    "view_both": "Και τα δύο",
+    "view_sun": "Κυρ",
+    "view_moon": "Σελήνη",
+    "sunrise": "Ανατολή του ηλίου",
+    "solar_noon": "Ηλιακό Μεσημέρι",
+    "sunset": "Ηλιοβασίλεμα",
+    "sun_elevation": "Υψόμετρο Ήλιου",
+    "azimuth_direction": "Αζιμούθιο / Κατεύθυνση",
+    "heading": "Επικεφαλίδα",
+    "above_horizon": "Πάνω από τον ορίζοντα",
+    "below_horizon": "Κάτω από τον ορίζοντα",
+    "daylight_remaining": "Απομένει το φως της ημέρας",
+    "illumination": "Φωτισμός",
+    "illuminated": "Φωτισμένο",
+    "moon_age": "Εποχή της Σελήνης",
+    "days": "ημέρες",
+    "days_short": "δ",
+    "days_old": "ηλικίας ημερών",
+    "next_full_moon": "Επόμενη Πανσέληνος",
+    "full_moon_in": "Πανσέληνος μέσα",
+    "new_moon_in": "Νέα Σελήνη μέσα",
+    "north": "Βόρεια",
+    "east": "Ανατολή",
+    "south": "Νότια",
+    "west": "Δύση",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
+    "active": "ενεργός",
+    "visibility": "Ορατότητα",
+    "today": "Σήμερα!",
+    "in_days": "σε {days} μέρες",
+    "peak_today": "Κορυφή σήμερα!",
+    "peak_in_days": "Κορυφή σε 17d {days}",
+    "active_peak_in": "Ενεργό (Αιχμή σε {days} ημέρες)",
+    "meteor_shower": "Βροχή μετεωριτών",
     "aurora_borealis": "Aurora Borealis",
     "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "pan_left": "Παν Αριστερά",
+    "pan_right": "Pan Right",
+    "days_one": "ημέρα",
+    "in_days_one": "σε {days} ημέρα",
+    "full_moon_in_one": "Πανσέληνος σε {days} μέρα",
+    "full_moon_in_other": "Πανσέληνος σε {days} ημέρες"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
+    "title": "Τίτλος κάρτας",
+    "placeholder_title": "Αστρονομικός Ήλιος & Σελήνη",
+    "sun_entity": "Ήλιος Οντότητα",
+    "moon_entity": "Οντότητα σελήνης (προαιρετικό)",
+    "placeholder_moon_entity": "sensor.moon_phase (αυτόματο)",
+    "moon_texture": "Διεύθυνση URL υφής σελήνης (ενσωματωμένη / \"καμία\" για διάνυσμα)",
+    "sun_texture": "URL υφής ήλιου (ενσωματωμένη / \"καμία\" για διάνυσμα)",
+    "earth_texture": "URL υφής Earth Horizon (ενσωματωμένη / \"καμία\" για διάνυσμα)",
+    "default_view": "Προεπιλεγμένη προβολή",
+    "view_both_combined": "Και τα δύο (Ήλιος & Σελήνη)",
+    "view_sun_only": "Ήλιος μόνο",
+    "view_moon_only": "Μόνο φεγγάρι",
+    "show_view_switcher": "Εμφάνιση εναλλαγής προβολής",
+    "show_heading_switcher": "Εμφάνιση εναλλαγής επικεφαλίδων",
+    "default_heading": "Προεπιλεγμένη κατεύθυνση προβολής (0° βόρεια, 180° νότια)",
+    "show_milestones": "Εμφάνιση ορόσημων (Αύξηση/Σετ)",
+    "show_stars": "Εμφάνιση Night Stars",
     "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "show_constellation_lines": "Γραμμές αστερισμού",
+    "show_astronomical_events": "Κορδέλα αστρονομικών γεγονότων",
+    "show_aurora": "Εμφάνιση Σέλας (Βόρειο / Νότιο Σέλας)",
+    "aurora_demo_mode": "Λειτουργία επίδειξης Aurora (Δοκιμή)",
+    "aurora_entity": "Οντότητα Aurora (προαιρετικό / αυτόματο)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
+    "new_moon": "Νέα Σελήνη",
+    "waxing_crescent": "Ημισέληνος με κερί",
+    "first_quarter": "Πρώτο τρίμηνο",
+    "waxing_gibbous": "Αποτρίχωση Gibbous",
+    "full_moon": "Πανσέληνος",
     "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "last_quarter": "Τελευταίο τρίμηνο",
+    "waning_crescent": "Ημισέληνος που εξαφανίζεται"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Μεγάλη Άρκτος (Μεγάλη Άρτα)",
+      "label": "Μεγάλη Άρκτος"
     },
     "ursa_minor": {
       "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "label": "Μικρή Άρκτος"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "Κασσιόπη",
+      "label": "Κασσιόπη"
     },
     "orion": {
-      "title": "Orion Constellation",
+      "title": "Αστερισμός Ωρίωνα",
       "label": "Orion"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Θερινό Τρίγωνο & Κύκνος",
+      "label": "Καλοκαιρινό Τρίγωνο"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Ταύρος και Πλειάδες (Επτά Αδερφές)",
+      "label": "Ταύρος & Πλειάδες"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "Δίδυμοι",
+      "label": "Δίδυμοι"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "Λέων",
+      "label": "Λέων"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "Canis Major (Σείριος)",
+      "label": "Σείριος (Τζάμπαρος Κάνις)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "Πήγασος",
+      "label": "Πήγασος"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Σταυρός του Νότου (Crux)",
+      "label": "Σταυρός του Νότου"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "Αφροδίτη (Evening Star)",
+      "label": "Αφροδίτη"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "Δίας",
+      "label": "Δίας"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "Άρης (Κόκκινος Πλανήτης)",
+      "label": "Άρης"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Ισημερία Μαρτίου",
+    "june_solstice": "Ηλιοστάσιο Ιουνίου",
+    "september_equinox": "Ισημερία Σεπτεμβρίου",
+    "december_solstice": "Ηλιοστάσιο του Δεκεμβρίου"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
+    "quadrantids": "Τεταρτοσφαίρια",
+    "lyrids": "Λυρίδες",
     "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "perseids": "Περσείδες",
+    "orionids": "Ωριωνίδες",
+    "leonids": "Λεωνίδες",
+    "geminids": "Δίδυμοι",
+    "ursids": "Ουρσίδες"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Ολική Έκλειψη Ηλίου",
+      "partial_lunar": "Μερική Έκλειψη Σελήνης",
+      "annular_solar": "Δακτυλιοειδής έκλειψη Ηλίου",
+      "great_total_solar": "Μεγάλη Ολική Έκλειψη Ηλίου",
+      "total_lunar_new_year": "Ολική Έκλειψη Σελήνης (Πρωτοχρονιά)",
+      "total_lunar": "Ολική Έκλειψη Σελήνης"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Ευρώπη / Γροιλανδία / Ισπανία",
+      "pacific_americas_europe": "Ειρηνικός / Αμερική / Ευρώπη",
+      "south_america_antarctica": "Νότια Αμερική / Ανταρκτική",
+      "mediterranean_north_africa_egypt": "Μεσόγειος / Βόρεια Αφρική / Αίγυπτος",
+      "globally_visible": "Ορατό παγκοσμίως",
+      "australia_new_zealand": "Αυστραλία / Νέα Ζηλανδία",
+      "europe_africa_asia": "Ευρώπη / Αφρική / Ασία",
+      "americas_europe_africa": "Αμερική / Ευρώπη / Αφρική"
     }
   }
 }

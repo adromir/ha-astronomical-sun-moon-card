@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "Eguzki eta Ilargi Astronomikoak",
+    "view_both": "Biak",
+    "view_sun": "Eguzkia",
+    "view_moon": "Ilargia",
+    "sunrise": "Egunsentia",
+    "solar_noon": "Eguzki eguerdia",
+    "sunset": "Ilunabarra",
+    "sun_elevation": "Eguzkiaren kota",
+    "azimuth_direction": "Azimut / Norabidea",
+    "heading": "Goiburua",
+    "above_horizon": "Horizontearen gainetik",
+    "below_horizon": "Horizontearen azpian",
+    "daylight_remaining": "Eguneko argia geratzen da",
+    "illumination": "Argiztapena",
+    "illuminated": "Argiztatuta",
+    "moon_age": "Ilargi Aroa",
+    "days": "egunak",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "egunen adina",
+    "next_full_moon": "Hurrengo Ilargi betea",
+    "full_moon_in": "Ilargi betea sartu da",
+    "new_moon_in": "Ilberria sartu",
+    "north": "Ipar",
+    "east": "Ekialdea",
+    "south": "Hegoaldea",
+    "west": "Mendebaldea",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,78 +34,82 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "active": "aktiboa",
+    "visibility": "Ikusgarritasuna",
+    "today": "Gaur!",
+    "in_days": "{days} egunetan",
+    "peak_today": "Gaur gailurra!",
+    "peak_in_days": "Gailurra 17d-n {days}",
+    "active_peak_in": "Aktiboa (gailurra {days} egunetan)",
+    "meteor_shower": "Meteoro zaparrada",
+    "aurora_borealis": "Aurora Boreala",
+    "aurora_australis": "Aurora Australiakoa",
+    "pan_left": "Pan Ezkerra",
+    "pan_right": "Pan Eskuinera",
+    "days_one": "eguna",
+    "in_days_one": "egun 1ean {days}",
+    "full_moon_in_one": "Ilbetea egun batean {days}",
+    "full_moon_in_other": "Ilbetea {days} egunetan"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "Txartelaren izenburua",
+    "placeholder_title": "Eguzki eta Ilargi Astronomikoak",
+    "sun_entity": "Eguzki Entitatea",
+    "moon_entity": "Moon Entitatea (aukerakoa)",
+    "placeholder_moon_entity": "sensor.moon_phase (automatikoki)",
+    "moon_texture": "Ilargiaren testura URLa (bektorerako txertatua / 'batere')",
+    "sun_texture": "Sun Texture URLa (bektorerako barneratua / 'ez ere')",
+    "earth_texture": "Earth Horizon Texture URLa (bektorerako txertatutakoa / 'ez ere')",
+    "default_view": "Ikuspegi lehenetsia",
+    "view_both_combined": "Biak (Eguzkia eta Ilargia)",
+    "view_sun_only": "Eguzkia Bakarrik",
+    "view_moon_only": "Ilargia Bakarrik",
+    "show_view_switcher": "Erakutsi Ikuspegi aldatzailea",
+    "show_heading_switcher": "Erakutsi goiburuen aldatzailea",
+    "default_heading": "Ikusteko goiburu lehenetsia (0° Ipar, 180° Hego)",
+    "show_milestones": "Erakutsi mugarriak (igoera/ezarri)",
+    "show_stars": "Erakutsi Gau Izarrak",
+    "show_constellations": "Real Constellations proiektua",
+    "show_constellation_lines": "Konstelazio-lerroak",
+    "show_astronomical_events": "Gertaera Astronomikoak Zinta",
+    "show_aurora": "Aurorak erakutsi (Iparraldeko / Hegoaldeko argiak)",
+    "aurora_demo_mode": "Aurora Demo modua (proba)",
+    "aurora_entity": "Aurora Entitatea (aukerakoa / automatikoa)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "Ilberria",
+    "waxing_crescent": "Argizari Ilargia",
+    "first_quarter": "Lehen Hiruhilekoa",
+    "waxing_gibbous": "Argizaria Gibosa",
+    "full_moon": "Ilargi betea",
+    "waning_gibbous": "Gibosa galtzen",
+    "last_quarter": "Azken Hiruhilekoa",
+    "waning_crescent": "Ilargierdi beherakorra"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Osa Handia (Ursa Major)",
+      "label": "Oskarra Handia"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "Little Dipper eta Polaris",
+      "label": "Piper txikia"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "Kasiopea",
+      "label": "Kasiopea"
     },
     "orion": {
-      "title": "Orion Constellation",
+      "title": "Orion konstelazioa",
       "label": "Orion"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Udako Triangelua eta Cygnus",
+      "label": "Udako Triangelua"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Taurus eta Pleiades (Zazpi ahizpa)",
+      "label": "Taurus eta Pleiades"
     },
     "gemini": {
       "title": "Gemini",
@@ -120,62 +124,62 @@
       "label": "Sirius (Canis Major)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "Pegaso",
+      "label": "Pegaso"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Hegoaldeko Gurutzea (Crux)",
+      "label": "Hegoaldeko Gurutzea"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "Artizarra (arratsaldeko izarra)",
+      "label": "Artizarra"
     },
     "jupiter": {
       "title": "Jupiter",
       "label": "Jupiter"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "Marte (planeta gorria)",
+      "label": "Marte"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Martxoko ekinozioa",
+    "june_solstice": "Ekaineko solstizioa",
+    "september_equinox": "Iraileko ekinozioa",
+    "december_solstice": "Abenduko solstizioa"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
+    "quadrantids": "Koadrantidoak",
+    "lyrids": "Liridak",
     "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "perseids": "Perseidak",
+    "orionids": "Orionidoak",
+    "leonids": "Leonidoak",
+    "geminids": "Geminidak",
+    "ursids": "Ursidak"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Eguzki-eklipse osoa",
+      "partial_lunar": "Ilargi eklipse partziala",
+      "annular_solar": "Eguzki-eklipse anularra",
+      "great_total_solar": "Eguzki Eklipse Osoa Handia",
+      "total_lunar_new_year": "Ilargi eklipse osoa (Urte Berria)",
+      "total_lunar": "Ilargi-eklipse osoa"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Europa / Groenlandia / Espainia",
+      "pacific_americas_europe": "Pazifikoa / Amerikak / Europa",
+      "south_america_antarctica": "Hego Amerika / Antartida",
+      "mediterranean_north_africa_egypt": "Mediterraneoa / Ipar Afrika / Egipto",
+      "globally_visible": "Mundu osoan ikusgai",
+      "australia_new_zealand": "Australia / Zelanda Berria",
+      "europe_africa_asia": "Europa / Afrika / Asia",
+      "americas_europe_africa": "Amerika / Europa / Afrika"
     }
   }
 }

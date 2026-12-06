@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "天文の太陽と月",
+    "view_both": "両方",
+    "view_sun": "太陽",
+    "view_moon": "月",
+    "sunrise": "日の出",
+    "solar_noon": "ソーラーヌーン",
+    "sunset": "日没",
+    "sun_elevation": "太陽の高度",
+    "azimuth_direction": "方位/方向",
+    "heading": "見出し",
+    "above_horizon": "地平線の上",
+    "below_horizon": "地平線の下",
+    "daylight_remaining": "日照時間が残っている",
+    "illumination": "イルミネーション",
+    "illuminated": "イルミネーション付き",
+    "moon_age": "月齢",
+    "days": "日",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "日数",
+    "next_full_moon": "次の満月",
+    "full_moon_in": "満月の日",
+    "new_moon_in": "の新月",
+    "north": "北",
+    "east": "東",
+    "south": "南",
+    "west": "西",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "active": "アクティブな",
+    "visibility": "可視性",
+    "today": "今日！",
+    "in_days": "17日以内に {days}",
+    "peak_today": "今日がピーク！",
+    "peak_in_days": "17日のピーク {days}",
+    "active_peak_in": "アクティブ ({days} 日のピーク)",
+    "meteor_shower": "流星群",
+    "aurora_borealis": "オーロラ",
+    "aurora_australis": "オーロラ・オーストラリス",
+    "pan_left": "左にパン",
+    "pan_right": "右にパン",
+    "days_one": "日",
+    "in_days_one": "1日で {days}",
+    "full_moon_in_one": "1日で満月 {days}",
+    "full_moon_in_other": "17日後の満月 {days}"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "カードタイトル",
+    "placeholder_title": "天文の太陽と月",
+    "sun_entity": "太陽の実体",
+    "moon_entity": "月の実体 (オプション)",
+    "placeholder_moon_entity": "センサー.ムーンフェイズ (自動)",
+    "moon_texture": "Moon Texture URL (組み込み / ベクターの場合は「なし」)",
+    "sun_texture": "Sun テクスチャ URL (組み込み / ベクターの場合は「なし」)",
+    "earth_texture": "Earth Horizon テクスチャ URL (組み込み / ベクターの場合は「なし」)",
+    "default_view": "デフォルトビュー",
+    "view_both_combined": "両方 (サンとムーン)",
+    "view_sun_only": "太陽のみ",
+    "view_moon_only": "月のみ",
+    "show_view_switcher": "ビュースイッチャーを表示",
+    "show_heading_switcher": "見出しスイッチャーを表示",
+    "default_heading": "デフォルトの表示方位 (北 0 度、南 180 度)",
+    "show_milestones": "マイルストーンを表示 (上昇/セット)",
+    "show_stars": "ナイトスターを表示",
+    "show_constellations": "プロジェクトの実際の星座",
+    "show_constellation_lines": "星座線",
+    "show_astronomical_events": "天文イベントリボン",
+    "show_aurora": "オーロラのショー (ノーザン ライト / サザン ライト)",
+    "aurora_demo_mode": "Aurora デモ モード (テスト)",
+    "aurora_entity": "Aurora エンティティ (オプション / 自動)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "新月",
+    "waxing_crescent": "ワックスがけの三日月",
+    "first_quarter": "第 1 四半期",
+    "waxing_gibbous": "ギブスのワックスがけ",
+    "full_moon": "満月",
+    "waning_gibbous": "衰退するギブス",
+    "last_quarter": "前四半期",
+    "waning_crescent": "下弦の三日月"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "北斗七星 (おおぐま座)",
+      "label": "北斗七星"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "リトルディッパーとポラリス",
+      "label": "リトルディッパー"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "カシオペア",
+      "label": "カシオペア"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "オリオン座",
+      "label": "オリオン座"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "夏の大三角と白鳥座",
+      "label": "夏の大三角"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "おうし座とプレアデス星団（セブンシスターズ）",
+      "label": "おうし座とプレアデス星団"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "ジェミニ",
+      "label": "ジェミニ"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "レオ",
+      "label": "レオ"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "おおいぬ座 (シリウス)",
+      "label": "シリウス (おおいぬ座)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "ペガサス",
+      "label": "ペガサス"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "サザンクロス（クルクス）",
+      "label": "サザンクロス"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "金星（宵の明星）",
+      "label": "金星"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "ジュピター",
+      "label": "ジュピター"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "火星 (赤い惑星)",
+      "label": "火星"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "3月のお彼岸",
+    "june_solstice": "6月至",
+    "september_equinox": "9月のお彼岸",
+    "december_solstice": "12月至"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
-    "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "quadrantids": "象限流星群",
+    "lyrids": "リリド",
+    "eta_aquariids": "みずがめ座イータ座",
+    "perseids": "ペルセウス座流星群",
+    "orionids": "オリオン座流星群",
+    "leonids": "しし座流星群",
+    "geminids": "ふたご座流星群",
+    "ursids": "ウルス科"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "皆既日食",
+      "partial_lunar": "部分月食",
+      "annular_solar": "金環日食",
+      "great_total_solar": "大皆既日食",
+      "total_lunar_new_year": "皆既月食（新年）",
+      "total_lunar": "皆既月食"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "ヨーロッパ / グリーンランド / スペイン",
+      "pacific_americas_europe": "太平洋 / アメリカ / ヨーロッパ",
+      "south_america_antarctica": "南アメリカ / 南極",
+      "mediterranean_north_africa_egypt": "地中海 / 北アフリカ / エジプト",
+      "globally_visible": "世界中で可視化",
+      "australia_new_zealand": "オーストラリア / ニュージーランド",
+      "europe_africa_asia": "ヨーロッパ / アフリカ / アジア",
+      "americas_europe_africa": "アメリカ/ヨーロッパ/アフリカ"
     }
   }
 }

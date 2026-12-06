@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
-    "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "title": "ఖగోళ సూర్యుడు & చంద్రుడు",
+    "view_both": "రెండూ",
+    "view_sun": "సూర్యుడు",
+    "view_moon": "చంద్రుడు",
+    "sunrise": "సూర్యోదయం",
+    "solar_noon": "సౌర మధ్యాహ్నం",
+    "sunset": "సూర్యాస్తమయం",
+    "sun_elevation": "సన్ ఎలివేషన్",
+    "azimuth_direction": "అజిముత్ / దర్శకత్వం",
+    "heading": "శీర్షిక",
+    "above_horizon": "హోరిజోన్ పైన",
+    "below_horizon": "హోరిజోన్ క్రింద",
+    "daylight_remaining": "పగలు మిగిలి ఉంది",
+    "illumination": "ప్రకాశం",
+    "illuminated": "ప్రకాశవంతమైంది",
+    "moon_age": "చంద్ర యుగం",
+    "days": "రోజులు",
+    "days_short": "డి",
+    "days_old": "రోజుల వయస్సు",
+    "next_full_moon": "తదుపరి పౌర్ణమి",
+    "full_moon_in": "లో పౌర్ణమి",
+    "new_moon_in": "లో అమావాస్య",
+    "north": "ఉత్తరం",
+    "east": "తూర్పు",
+    "south": "దక్షిణ",
+    "west": "వెస్ట్",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "active": "చురుకుగా",
+    "visibility": "దృశ్యమానత",
+    "today": "ఈరోజు!",
+    "in_days": "{days} రోజుల్లో",
+    "peak_today": "నేడు శిఖరం!",
+    "peak_in_days": "17డిలో గరిష్ట స్థాయి {days}",
+    "active_peak_in": "సక్రియం (17డిలో గరిష్టం) {days}",
+    "meteor_shower": "ఉల్కాపాతం",
+    "aurora_borealis": "అరోరా బొరియాలిస్",
+    "aurora_australis": "అరోరా ఆస్ట్రేలిస్",
+    "pan_left": "ఎడమకు పాన్ చేయండి",
+    "pan_right": "కుడివైపు పాన్ చేయండి",
+    "days_one": "రోజు",
+    "in_days_one": "{days} రోజులో",
+    "full_moon_in_one": "{days} రోజులో పౌర్ణమి",
+    "full_moon_in_other": "{days} రోజుల్లో పౌర్ణమి"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "కార్డ్ శీర్షిక",
+    "placeholder_title": "ఖగోళ సూర్యుడు & చంద్రుడు",
+    "sun_entity": "సన్ ఎంటిటీ",
+    "moon_entity": "మూన్ ఎంటిటీ (ఐచ్ఛికం)",
+    "placeholder_moon_entity": "sensor.moon_phase (ఆటో)",
+    "moon_texture": "మూన్ టెక్స్చర్ URL (వెక్టార్ కోసం అంతర్నిర్మిత / 'ఏదీ లేదు')",
+    "sun_texture": "సన్ టెక్చర్ URL (వెక్టార్ కోసం అంతర్నిర్మిత / 'ఏదీ లేదు')",
+    "earth_texture": "ఎర్త్ హారిజన్ ఆకృతి URL (వెక్టర్ కోసం అంతర్నిర్మిత / 'ఏదీ లేదు')",
+    "default_view": "డిఫాల్ట్ వీక్షణ",
+    "view_both_combined": "రెండూ (సూర్యుడు & చంద్రుడు)",
+    "view_sun_only": "సూర్యుడు మాత్రమే",
+    "view_moon_only": "చంద్రుడు మాత్రమే",
+    "show_view_switcher": "వీక్షణ స్విచ్చర్‌ను చూపు",
+    "show_heading_switcher": "హెడ్డింగ్ స్విచ్చర్‌ని చూపించు",
+    "default_heading": "డిఫాల్ట్ వీక్షణ శీర్షిక (0° ఉత్తరం, 180° దక్షిణం)",
+    "show_milestones": "మైలురాళ్లను చూపించు (రైజ్/సెట్)",
+    "show_stars": "రాత్రి నక్షత్రాలను చూపించు",
+    "show_constellations": "ప్రాజెక్ట్ రియల్ కాన్స్టెలేషన్స్",
+    "show_constellation_lines": "కాన్స్టెలేషన్ లైన్స్",
+    "show_astronomical_events": "ఖగోళ సంఘటనలు రిబ్బన్",
+    "show_aurora": "అరోరాలను చూపించు (ఉత్తర / దక్షిణ లైట్లు)",
+    "aurora_demo_mode": "అరోరా డెమో మోడ్ (పరీక్ష)",
+    "aurora_entity": "అరోరా ఎంటిటీ (ఐచ్ఛికం / ఆటో)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "అమావాస్య",
+    "waxing_crescent": "వాక్సింగ్ చంద్రవంక",
+    "first_quarter": "మొదటి త్రైమాసికం",
+    "waxing_gibbous": "వాక్సింగ్ గిబ్బస్",
+    "full_moon": "పౌర్ణమి",
+    "waning_gibbous": "క్షీణిస్తున్న గిబ్బస్",
+    "last_quarter": "చివరి త్రైమాసికం",
+    "waning_crescent": "క్షీణిస్తున్న చంద్రవంక"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "బిగ్ డిప్పర్ (ఉర్సా మేజర్)",
+      "label": "బిగ్ డిప్పర్"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "లిటిల్ డిప్పర్ & పొలారిస్",
+      "label": "లిటిల్ డిప్పర్"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "కాసియోపియా",
+      "label": "కాసియోపియా"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "ఓరియన్ కాన్స్టెలేషన్",
+      "label": "ఓరియన్"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "వేసవి ట్రయాంగిల్ & సిగ్నస్",
+      "label": "వేసవి ట్రయాంగిల్"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "వృషభం & ప్లీయాడ్స్ (ఏడు మంది సోదరీమణులు)",
+      "label": "వృషభం & ప్లియేడ్స్"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "మిధునరాశి",
+      "label": "మిధునరాశి"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "సింహ రాశి",
+      "label": "సింహ రాశి"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "కానిస్ మేజర్ (సిరియస్)",
+      "label": "సిరియస్ (కానిస్ మేజర్)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "పెగాసస్",
+      "label": "పెగాసస్"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "సదరన్ క్రాస్ (క్రక్స్)",
+      "label": "సదరన్ క్రాస్"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "వీనస్ (ఈవినింగ్ స్టార్)",
+      "label": "శుక్రుడు"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "బృహస్పతి",
+      "label": "బృహస్పతి"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "మార్స్ (రెడ్ ప్లానెట్)",
+      "label": "అంగారకుడు"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "మార్చి విషువత్తు",
+    "june_solstice": "జూన్ అయనాంతం",
+    "september_equinox": "సెప్టెంబర్ విషువత్తు",
+    "december_solstice": "డిసెంబర్ అయనాంతం"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
-    "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "quadrantids": "క్వాడ్రాంటిడ్స్",
+    "lyrids": "లిరిడ్స్",
+    "eta_aquariids": "ఎటా అక్వేరిడ్స్",
+    "perseids": "పెర్సీడ్స్",
+    "orionids": "ఓరియోనిడ్స్",
+    "leonids": "లియోనిడ్స్",
+    "geminids": "జెమినిడ్స్",
+    "ursids": "ఉర్సిడ్స్"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "సంపూర్ణ సూర్యగ్రహణం",
+      "partial_lunar": "పాక్షిక చంద్ర గ్రహణం",
+      "annular_solar": "కంకణాకార సూర్యగ్రహణం",
+      "great_total_solar": "మహా సంపూర్ణ సూర్యగ్రహణం",
+      "total_lunar_new_year": "సంపూర్ణ చంద్రగ్రహణం (నూతన సంవత్సరం)",
+      "total_lunar": "సంపూర్ణ చంద్రగ్రహణం"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "యూరోప్ / గ్రీన్లాండ్ / స్పెయిన్",
+      "pacific_americas_europe": "పసిఫిక్ / అమెరికా / యూరప్",
+      "south_america_antarctica": "దక్షిణ అమెరికా / అంటార్కిటికా",
+      "mediterranean_north_africa_egypt": "మధ్యధరా / ఉత్తర ఆఫ్రికా / ఈజిప్ట్",
+      "globally_visible": "ప్రపంచవ్యాప్తంగా కనిపిస్తుంది",
+      "australia_new_zealand": "ఆస్ట్రేలియా / న్యూజిలాండ్",
+      "europe_africa_asia": "యూరప్ / ఆఫ్రికా / ఆసియా",
+      "americas_europe_africa": "అమెరికా / యూరప్ / ఆఫ్రికా"
     }
   }
 }

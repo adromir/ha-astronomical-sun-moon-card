@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "Sole e Luna astronomici",
+    "view_both": "Entrambi",
+    "view_sun": "Sole",
+    "view_moon": "Luna",
+    "sunrise": "Alba",
+    "solar_noon": "Mezzogiorno solare",
+    "sunset": "Tramonto",
+    "sun_elevation": "Elevazione del sole",
+    "azimuth_direction": "Azimut/Direzione",
+    "heading": "Intestazione",
+    "above_horizon": "Sopra l'orizzonte",
+    "below_horizon": "Sotto l'orizzonte",
+    "daylight_remaining": "Luce diurna rimanente",
+    "illumination": "Illuminazione",
+    "illuminated": "Illuminato",
+    "moon_age": "Età della Luna",
+    "days": "giorni",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "giorni di età",
+    "next_full_moon": "Prossima Luna Piena",
+    "full_moon_in": "Luna piena dentro",
+    "new_moon_in": "Luna nuova in arrivo",
+    "north": "Nord",
+    "east": "Est",
+    "south": "Sud",
+    "west": "Ovest",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "active": "attivo",
+    "visibility": "Visibilità",
+    "today": "Oggi!",
+    "in_days": "tra {days} giorni",
+    "peak_today": "Picco oggi!",
+    "peak_in_days": "Picco nel 17d {days}",
+    "active_peak_in": "Attivo (picco in {days} giorni)",
+    "meteor_shower": "Pioggia di meteoriti",
+    "aurora_borealis": "Aurora boreale",
+    "aurora_australis": "Aurora Australe",
+    "pan_left": "Panoramica a sinistra",
+    "pan_right": "Panoramica a destra",
+    "days_one": "giorno",
+    "in_days_one": "tra {days} giorno",
+    "full_moon_in_one": "Luna piena in {days} giorno",
+    "full_moon_in_other": "Luna piena tra {days} giorni"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "Titolo della carta",
+    "placeholder_title": "Sole e Luna astronomici",
+    "sun_entity": "Entità del Sole",
+    "moon_entity": "Entità Lunare (opzionale)",
+    "placeholder_moon_entity": "sensor.moon_phase (automatico)",
+    "moon_texture": "URL texture lunare (integrato/'nessuno' per il vettore)",
+    "sun_texture": "URL Sun Texture (integrato/'nessuno' per il vettore)",
+    "earth_texture": "URL texture Earth Horizon (integrato/'nessuno' per il vettore)",
+    "default_view": "Visualizzazione predefinita",
+    "view_both_combined": "Entrambi (Sole e Luna)",
+    "view_sun_only": "Solo sole",
+    "view_moon_only": "Solo Luna",
+    "show_view_switcher": "Mostra il commutatore di visualizzazione",
+    "show_heading_switcher": "Mostra il cambio di intestazione",
+    "default_heading": "Direzione di visualizzazione predefinita (0° nord, 180° sud)",
+    "show_milestones": "Mostra traguardi (aumento/tramonto)",
+    "show_stars": "Mostra Stelle notturne",
+    "show_constellations": "Progetto Costellazioni Reali",
+    "show_constellation_lines": "Linee di costellazione",
+    "show_astronomical_events": "Nastro degli eventi astronomici",
+    "show_aurora": "Mostra aurore (aurora boreale/aurora meridionale)",
+    "aurora_demo_mode": "Modalità demo Aurora (prova)",
+    "aurora_entity": "Entità Aurora (opzionale/automatica)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "Luna Nuova",
+    "waxing_crescent": "Mezzaluna ceretta",
+    "first_quarter": "Primo quarto",
+    "waxing_gibbous": "Gibbosa ceretta",
+    "full_moon": "Luna piena",
+    "waning_gibbous": "Gibbous calante",
+    "last_quarter": "Ultimo quarto",
+    "waning_crescent": "Mezzaluna calante"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Grande Carro (Orsa Maggiore)",
+      "label": "Grande Carro"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "Piccolo Carro e Stella Polare",
+      "label": "Piccolo Carro"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "Cassiopea",
+      "label": "Cassiopea"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "Costellazione di Orione",
+      "label": "Orione"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Triangolo estivo e Cigno",
+      "label": "Triangolo estivo"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Toro e Pleiadi (Sette Sorelle)",
+      "label": "Toro e Pleiadi"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "Gemelli",
+      "label": "Gemelli"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "Leone",
+      "label": "Leone"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "Cane Maggiore (Sirio)",
+      "label": "Sirio (Cane Maggiore)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "Pegaso",
+      "label": "Pegaso"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Croce del Sud (Croce)",
+      "label": "Croce del Sud"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "Venere (Stella della sera)",
+      "label": "Venere"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "Giove",
+      "label": "Giove"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "Marte (Pianeta Rosso)",
+      "label": "Marte"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Equinozio di marzo",
+    "june_solstice": "Solstizio di giugno",
+    "september_equinox": "Equinozio di settembre",
+    "december_solstice": "Solstizio di dicembre"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
-    "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "quadrantids": "Quadrantidi",
+    "lyrids": "Liridi",
+    "eta_aquariids": "Eta Acquaridi",
+    "perseids": "Perseidi",
+    "orionids": "Orionidi",
+    "leonids": "Leonidi",
+    "geminids": "Geminidi",
+    "ursids": "Ursidi"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Eclissi solare totale",
+      "partial_lunar": "Eclissi lunare parziale",
+      "annular_solar": "Eclissi solare anulare",
+      "great_total_solar": "Grande eclissi solare totale",
+      "total_lunar_new_year": "Eclissi lunare totale (Capodanno)",
+      "total_lunar": "Eclissi lunare totale"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Europa/Groenlandia/Spagna",
+      "pacific_americas_europe": "Pacifico/Americhe/Europa",
+      "south_america_antarctica": "Sud America/Antartide",
+      "mediterranean_north_africa_egypt": "Mediterraneo/Nord Africa/Egitto",
+      "globally_visible": "Visibile a livello globale",
+      "australia_new_zealand": "Australia/Nuova Zelanda",
+      "europe_africa_asia": "Europa/Africa/Asia",
+      "americas_europe_africa": "Americhe/Europa/Africa"
     }
   }
 }

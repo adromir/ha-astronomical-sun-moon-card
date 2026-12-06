@@ -39,13 +39,17 @@
     "today": "Today!",
     "in_days": "in {days} days",
     "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
+    "peak_in_days": "Peak in 17d {days}",
+    "active_peak_in": "Active (Peak in 17d) {days}",
     "meteor_shower": "Meteor Shower",
     "aurora_borealis": "Aurora Borealis",
     "aurora_australis": "Aurora Australis",
     "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "pan_right": "Pan Right",
+    "days_one": "day",
+    "in_days_one": "in {days} day",
+    "full_moon_in_one": "Full moon in {days} day",
+    "full_moon_in_other": "Full moon in {days} days"
   },
   "editor": {
     "title": "Card Title",

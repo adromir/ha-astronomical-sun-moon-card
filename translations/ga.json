@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "An Ghrian agus an Ghealach Réalteolaíoch",
+    "view_both": "An dá",
+    "view_sun": "Ghrian",
+    "view_moon": "Gealach",
+    "sunrise": "Éirí na gréine",
+    "solar_noon": "Gréine meán lae",
+    "sunset": "Luí na gréine",
+    "sun_elevation": "Airde na Gréine",
+    "azimuth_direction": "Azimuth / Treo",
+    "heading": "Ceannteideal",
+    "above_horizon": "Thar na spéire",
+    "below_horizon": "Thíos spéire",
+    "daylight_remaining": "Solas lae fágtha",
+    "illumination": "Soilsiú",
+    "illuminated": "Soilsithe",
+    "moon_age": "Gealach Aois",
+    "days": "laethanta",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "lá aois",
+    "next_full_moon": "An Ghealach Iomlán seo chugainn",
+    "full_moon_in": "Gealach lán i",
+    "new_moon_in": "Gealach nua i",
+    "north": "Thuaidh",
+    "east": "Oirthear",
+    "south": "Theas",
+    "west": "Thiar",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,82 +34,86 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
+    "active": "gníomhach",
+    "visibility": "Infheictheacht",
+    "today": "Inniu!",
+    "in_days": "i {days} lá",
+    "peak_today": "Buaic inniu!",
+    "peak_in_days": "Buaic i 17d {days}",
+    "active_peak_in": "Gníomhach (Buaic i 17d) {days}",
+    "meteor_shower": "Cith Meteor",
     "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "aurora_australis": "Aurora na hAstráile",
+    "pan_left": "Pan ar chlé",
+    "pan_right": "Pan ar dheis",
+    "days_one": "lá",
+    "in_days_one": "i {days} lá",
+    "full_moon_in_one": "Gealach iomlán i {days} lá",
+    "full_moon_in_other": "Gealach iomlán i {days} lá"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "Teideal an Chárta",
+    "placeholder_title": "An Ghrian agus an Ghealach Réalteolaíoch",
+    "sun_entity": "Aonán Sun",
+    "moon_entity": "Aonán Gealach (roghnach)",
+    "placeholder_moon_entity": "sensor.moon_phase (uathoibríoch)",
+    "moon_texture": "URL Uigeacht Gealach (insuite / 'níl ar bith' le haghaidh veicteora)",
+    "sun_texture": "URL Uigeacht na Gréine (tógtha i / 'níl ar bith' le haghaidh veicteora)",
+    "earth_texture": "URL Uigeacht Earth Horizon (tógtha i / 'níl ar bith' le haghaidh veicteora)",
+    "default_view": "Amharc Réamhshocraithe",
+    "view_both_combined": "An dá (Grian & Gealach)",
+    "view_sun_only": "Ghrian amháin",
+    "view_moon_only": "Gealach Amháin",
+    "show_view_switcher": "Taispeáin View Switcher",
+    "show_heading_switcher": "Taispeáin Ceannteideal Switcher",
+    "default_heading": "Ceannteideal Réamhshocraithe Amharc (0° Thuaidh, 180° ó Dheas)",
+    "show_milestones": "Taispeáin Garspriocanna (Éirigh/Socraigh)",
+    "show_stars": "Taispeáin Réaltaí Oíche",
+    "show_constellations": "Tionscadal réaltbhuíonta",
+    "show_constellation_lines": "Línte réaltbhuíon",
+    "show_astronomical_events": "Ribín Imeachtaí Réalteolaíocha",
+    "show_aurora": "Taispeáin Auroras (Soilse an Tuaiscirt / an Deiscirt)",
+    "aurora_demo_mode": "Mód Taispeána Aurora (Tástáil)",
+    "aurora_entity": "Aonán Aurora (roghnach / uathoibríoch)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
+    "new_moon": "Gealach Nua",
+    "waxing_crescent": "Corrán céirithe",
+    "first_quarter": "An Chéad Cheathrú",
     "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "full_moon": "Gealach Lán",
+    "waning_gibbous": "Gibbous uaigneach",
+    "last_quarter": "Ceathrú dheireanach",
+    "waning_crescent": "Corrán Éanlaithe"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Gabha Dubh Mór (Ursa Major)",
+      "label": "Gabha Dubh Mór"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "Gabha Dubh Beag & Polaris",
+      "label": "Gabha Dubh Beag"
     },
     "cassiopeia": {
       "title": "Cassiopeia",
       "label": "Cassiopeia"
     },
     "orion": {
-      "title": "Orion Constellation",
+      "title": "Réaltbhuíon Orion",
       "label": "Orion"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Triantán Samhraidh & Cygnus",
+      "label": "Triantán Samhraidh"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Tarbh & Pleiades (Seacht nDeirfiúr)",
+      "label": "Tarbh & Pleiades"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "Cúpla",
+      "label": "Cúpla"
     },
     "leo": {
       "title": "Leo",
@@ -117,65 +121,65 @@
     },
     "canis_major": {
       "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "label": "Sirius (Cainis Mhór)"
     },
     "pegasus": {
       "title": "Pegasus",
       "label": "Pegasus"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Crois Theas (Crux)",
+      "label": "Crois Theas"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "Véineas (Réalt na Tráthnóna)",
+      "label": "Véineas"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "Iúpatar",
+      "label": "Iúpatar"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
+      "title": "Mars (Pláinéad Dearg)",
       "label": "Mars"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Equinox Márta",
+    "june_solstice": "Grianstad an Mheithimh",
+    "september_equinox": "Meán Fómhair Meán Fómhair",
+    "december_solstice": "Grianstad na Nollag"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
+    "quadrantids": "Ceathairnidí",
     "lyrids": "Lyrids",
     "eta_aquariids": "Eta Aquariids",
     "perseids": "Perseids",
-    "orionids": "Orionids",
+    "orionids": "Orainidí",
     "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "geminids": "Geminis",
+    "ursids": "Ursaigh"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Iomlán Gréine Eclipse",
+      "partial_lunar": "Eclipse Lunar páirteach",
+      "annular_solar": "Eclipse Gréine Annular",
+      "great_total_solar": "Mór Iomlán Gréine Eclipse",
+      "total_lunar_new_year": "Iomlán Lunar Eclipse (Bliain Nua)",
+      "total_lunar": "Iomlán Lunar Eclipse"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "An Eoraip / an Ghraonlainn / an Spáinn",
+      "pacific_americas_europe": "An tAigéan Ciúin / Meiriceá / Eoraip",
+      "south_america_antarctica": "Meiriceá Theas / Antartaice",
+      "mediterranean_north_africa_egypt": "an Mheánmhuir / an Afraic Thuaidh / an Éigipt",
+      "globally_visible": "Infheicthe ar fud an domhain",
+      "australia_new_zealand": "An Astráil / An Nua-Shéalainn",
+      "europe_africa_asia": "An Eoraip / an Afraic / Áise",
+      "americas_europe_africa": "Mheiriceá / Eoraip / Afraic"
     }
   }
 }

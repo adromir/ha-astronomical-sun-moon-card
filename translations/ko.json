@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
-    "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "title": "천문 태양과 달",
+    "view_both": "둘 다",
+    "view_sun": "태양",
+    "view_moon": "달",
+    "sunrise": "일출",
+    "solar_noon": "태양 정오",
+    "sunset": "일몰",
+    "sun_elevation": "태양 고도",
+    "azimuth_direction": "방위각 / 방향",
+    "heading": "제목",
+    "above_horizon": "지평선 위",
+    "below_horizon": "지평선 아래",
+    "daylight_remaining": "남은 일광",
+    "illumination": "조명",
+    "illuminated": "조명",
+    "moon_age": "달의 시대",
+    "days": "일",
+    "days_short": "디",
+    "days_old": "일 나이",
+    "next_full_moon": "다음 보름달",
+    "full_moon_in": "보름달이 뜬다",
+    "new_moon_in": "초승달",
+    "north": "북쪽",
+    "east": "동쪽",
+    "south": "남쪽",
+    "west": "서쪽",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "active": "활성",
+    "visibility": "가시성",
+    "today": "오늘!",
+    "in_days": "17일 안에 {days}",
+    "peak_today": "오늘 최고!",
+    "peak_in_days": "17일에 최고조에 달함 {days}",
+    "active_peak_in": "활성(17일에 피크) {days}",
+    "meteor_shower": "유성우",
+    "aurora_borealis": "오로라 보레알리스",
+    "aurora_australis": "오로라 오스트랄리스",
+    "pan_left": "왼쪽으로 이동",
+    "pan_right": "오른쪽으로 이동",
+    "days_one": "일",
+    "in_days_one": "1일 안에 {days}",
+    "full_moon_in_one": "1일 만에 보름달 {days}",
+    "full_moon_in_other": "17일 만에 보름달이 뜬다 {days}"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "카드 제목",
+    "placeholder_title": "천문 태양과 달",
+    "sun_entity": "썬 엔터티",
+    "moon_entity": "달 엔터티(선택 사항)",
+    "placeholder_moon_entity": "센서.문_페이즈(자동)",
+    "moon_texture": "달 텍스처 URL(내장/벡터의 경우 '없음')",
+    "sun_texture": "Sun 텍스처 URL(내장/벡터의 경우 '없음')",
+    "earth_texture": "Earth Horizon 텍스처 URL(내장/벡터의 경우 '없음')",
+    "default_view": "기본 보기",
+    "view_both_combined": "둘 다(태양과 달)",
+    "view_sun_only": "태양만",
+    "view_moon_only": "달만",
+    "show_view_switcher": "보기 전환기 표시",
+    "show_heading_switcher": "제목 전환기 표시",
+    "default_heading": "기본 보기 방향(북쪽 0°, 남쪽 180°)",
+    "show_milestones": "이정표 표시(상승/설정)",
+    "show_stars": "밤의 별을 보여주세요",
+    "show_constellations": "프로젝트 실제 별자리",
+    "show_constellation_lines": "별자리 라인",
+    "show_astronomical_events": "천문 이벤트 리본",
+    "show_aurora": "오로라 보기(북극광/남극광)",
+    "aurora_demo_mode": "Aurora 데모 모드(테스트)",
+    "aurora_entity": "Aurora 엔터티(선택 사항/자동)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "뉴문",
+    "waxing_crescent": "왁싱 초승달",
+    "first_quarter": "1분기",
+    "waxing_gibbous": "왁싱",
+    "full_moon": "보름달",
+    "waning_gibbous": "쇠퇴하는 기버스",
+    "last_quarter": "지난 분기",
+    "waning_crescent": "쇠퇴하는 초승달"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "북두칠성(큰곰자리)",
+      "label": "북두칠성"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "리틀 디퍼 & 폴라리스",
+      "label": "작은 국자"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "카시오페이아",
+      "label": "카시오페이아"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "오리온 별자리",
+      "label": "오리온"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "여름의 대삼각형 & 시그너스",
+      "label": "여름의 대삼각형"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "황소자리와 플레이아데스(세븐 시스터즈)",
+      "label": "황소자리 & 플레이아데스"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "쌍둥이자리",
+      "label": "쌍둥이자리"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "레오",
+      "label": "레오"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "큰개자리(시리우스)",
+      "label": "시리우스(큰개자리)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "페가수스",
+      "label": "페가수스"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "서던 크로스(크룩스)",
+      "label": "서던 크로스"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "비너스(저녁 별)",
+      "label": "비너스"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "목성",
+      "label": "목성"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "화성(붉은 행성)",
+      "label": "화성"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "3월 춘분",
+    "june_solstice": "6월 동지",
+    "september_equinox": "9월 춘분",
+    "december_solstice": "12월 동지"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
-    "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
+    "quadrantids": "사분면",
+    "lyrids": "리리드",
+    "eta_aquariids": "에타 물병자리",
+    "perseids": "페르세우스",
+    "orionids": "오리온자리",
+    "leonids": "레오니드",
+    "geminids": "쌍둥이자리",
     "ursids": "Ursids"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "개기 일식",
+      "partial_lunar": "부분월식",
+      "annular_solar": "환상 일식",
+      "great_total_solar": "개기일식",
+      "total_lunar_new_year": "개기월식(새해)",
+      "total_lunar": "개기 월식"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "유럽/그린란드/스페인",
+      "pacific_americas_europe": "태평양 / 미주 / 유럽",
+      "south_america_antarctica": "남미/남극",
+      "mediterranean_north_africa_egypt": "지중해/북아프리카/이집트",
+      "globally_visible": "전 세계적으로 표시됨",
+      "australia_new_zealand": "호주/뉴질랜드",
+      "europe_africa_asia": "유럽/아프리카/아시아",
+      "americas_europe_africa": "미주 / 유럽 / 아프리카"
     }
   }
 }

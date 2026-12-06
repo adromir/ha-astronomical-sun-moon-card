@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "Astronomia Suno & Luno",
+    "view_both": "Ambaŭ",
+    "view_sun": "Suno",
+    "view_moon": "Luno",
+    "sunrise": "Sunleviĝo",
+    "solar_noon": "Suna Tagmezo",
+    "sunset": "Sunsubiro",
+    "sun_elevation": "Suna Alteco",
+    "azimuth_direction": "Azimuto / Direkto",
+    "heading": "Titolo",
+    "above_horizon": "Super la horizonto",
+    "below_horizon": "Sub la horizonto",
+    "daylight_remaining": "Restas taglumo",
+    "illumination": "Lumigo",
+    "illuminated": "Lumigita",
+    "moon_age": "Luna Aĝo",
+    "days": "tagoj",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "tagoj aĝo",
+    "next_full_moon": "Venonta Plenluno",
+    "full_moon_in": "Plenluno en",
+    "new_moon_in": "Novluno en",
+    "north": "Nordo",
+    "east": "Oriento",
+    "south": "Suda",
+    "west": "Okcidenta",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "active": "aktiva",
+    "visibility": "Videbleco",
+    "today": "Hodiaŭ!",
+    "in_days": "en {days} tagoj",
+    "peak_today": "Pinto Hodiaŭ!",
+    "peak_in_days": "Pinto en 17d {days}",
+    "active_peak_in": "Aktiva (Pinto en 17d) {days}",
+    "meteor_shower": "Meteora pluvo",
+    "aurora_borealis": "Boreala Aŭroro",
+    "aurora_australis": "Aŭstrala Aŭroro",
+    "pan_left": "Pano Maldekstre",
+    "pan_right": "Pan Dekstre",
+    "days_one": "tago",
+    "in_days_one": "en {days} tago",
+    "full_moon_in_one": "Plena luno en {days} tago",
+    "full_moon_in_other": "Plenluno en {days} tagoj"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "Karto-Titolo",
+    "placeholder_title": "Astronomia Suno & Luno",
+    "sun_entity": "Suna Ento",
+    "moon_entity": "Luna Ento (laŭvola)",
+    "placeholder_moon_entity": "sensor.moon_phase (aŭtomata)",
+    "moon_texture": "URL de Luno-Teksturo (enkonstruita/'neniu' por vektoro)",
+    "sun_texture": "Suna Tekstura URL (enkonstruita / 'neniu' por vektoro)",
+    "earth_texture": "Tera Horizon Tekstura URL (enkonstruita / 'neniu' por vektoro)",
+    "default_view": "Defaŭlta Vido",
+    "view_both_combined": "Ambaŭ (Suno & Luno)",
+    "view_sun_only": "Nur Suno",
+    "view_moon_only": "Nur Luno",
+    "show_view_switcher": "Montru Vidan Ŝaltilon",
+    "show_heading_switcher": "Montri Titoli Ŝaltilon",
+    "default_heading": "Defaŭlta Vida Titolo (0° Norda, 180° Sudo)",
+    "show_milestones": "Montri Mejloŝtonojn (Leviĝo/Aro)",
+    "show_stars": "Montru Noktajn Stelojn",
+    "show_constellations": "Projekto Realaj Konstelacioj",
+    "show_constellation_lines": "Konstelaciaj Linioj",
+    "show_astronomical_events": "Rubando de Astronomiaj Eventoj",
+    "show_aurora": "Montru Aŭrorojn (Norda/Suda Lumo)",
+    "aurora_demo_mode": "Aŭrora Demo-Reĝimo (Testo)",
+    "aurora_entity": "Aurora Ento (laŭvola/aŭtomata)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
+    "new_moon": "Novluno",
+    "waxing_crescent": "Veksanta Lunarko",
+    "first_quarter": "Unua Kvarono",
     "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "full_moon": "Plena Luno",
+    "waning_gibbous": "Malkreskanta Gibozo",
+    "last_quarter": "Lasta Kvarono",
+    "waning_crescent": "Malkreskanta Lunarko"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Granda Urso (Granda Urso)",
+      "label": "Granda Urso"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "Malgranda Urso & Polaris",
+      "label": "Eta Urso"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "Kasiopeo",
+      "label": "Kasiopeo"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "Oriona Konstelacio",
+      "label": "Oriono"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Somera Triangulo & Cigno",
+      "label": "Somera Triangulo"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Taŭro kaj Plejadoj (Sep Fratinoj)",
+      "label": "Taŭro & Plejadoj"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "Ĝemeloj",
+      "label": "Ĝemeloj"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "Leono",
+      "label": "Leono"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "Canis Major (Siriuso)",
+      "label": "Siriuso (Canis Major)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "Pegazo",
+      "label": "Pegazo"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Suda Kruco (Kruco)",
+      "label": "Suda Kruco"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "Venuso (Vesperostelo)",
+      "label": "Venuso"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "Jupitero",
+      "label": "Jupitero"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "Marso (Ruĝa Planedo)",
+      "label": "Marso"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Ekvinokso de marto",
+    "june_solstice": "Junio Solstico",
+    "september_equinox": "Ekvinokso de septembro",
+    "december_solstice": "Solstico de decembro"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
+    "quadrantids": "Kvadrantidoj",
     "lyrids": "Lyrids",
-    "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "eta_aquariids": "Eta Akvariedoj",
+    "perseids": "Perseidoj",
+    "orionids": "Orionidoj",
+    "leonids": "Leonidoj",
+    "geminids": "Geminidoj",
+    "ursids": "Ursidoj"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Tuta Suna Eklipso",
+      "partial_lunar": "Parta Luna Eklipso",
+      "annular_solar": "Anula Suna Eklipso",
+      "great_total_solar": "Granda Tuta Suna Eklipso",
+      "total_lunar_new_year": "Tuta Luna Eklipso (Novjaro)",
+      "total_lunar": "Tuta Luna Eklipso"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Eŭropo / Gronlando / Hispanio",
+      "pacific_americas_europe": "Pacifiko / Amerikoj / Eŭropo",
+      "south_america_antarctica": "Sudameriko / Antarkto",
+      "mediterranean_north_africa_egypt": "Mediteraneo / Nordafriko / Egiptio",
+      "globally_visible": "Tutmonde videbla",
+      "australia_new_zealand": "Aŭstralio / Nov-Zelando",
+      "europe_africa_asia": "Eŭropo / Afriko / Azio",
+      "americas_europe_africa": "Amerikoj / Eŭropo / Afriko"
     }
   }
 }

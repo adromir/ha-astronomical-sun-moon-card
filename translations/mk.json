@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
-    "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "title": "Астрономски Сонце и Месечина",
+    "view_both": "И двете",
+    "view_sun": "Сонцето",
+    "view_moon": "Месечината",
+    "sunrise": "Изгрејсонце",
+    "solar_noon": "Соларно пладне",
+    "sunset": "Зајдисонце",
+    "sun_elevation": "Издигнување на сонцето",
+    "azimuth_direction": "Азимут / Насока",
+    "heading": "Наслов",
+    "above_horizon": "Над хоризонтот",
+    "below_horizon": "Под хоризонтот",
+    "daylight_remaining": "Преостаната дневна светлина",
+    "illumination": "Осветлување",
+    "illuminated": "Осветлен",
+    "moon_age": "Месечината доба",
+    "days": "денови",
+    "days_short": "г",
+    "days_old": "дневна возраст",
+    "next_full_moon": "Следна полна месечина",
+    "full_moon_in": "Полна месечина во",
+    "new_moon_in": "Нова месечина во",
+    "north": "Север",
+    "east": "Исток",
+    "south": "Југ",
+    "west": "Запад",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "active": "активни",
+    "visibility": "Видливост",
+    "today": "Денеска!",
+    "in_days": "за {days} дена",
+    "peak_today": "Врв денес!",
+    "peak_in_days": "Врв во {days} г",
+    "active_peak_in": "Активен (врв во {days} ден)",
+    "meteor_shower": "Метеорски дожд",
+    "aurora_borealis": "Аурора Бореалис",
+    "aurora_australis": "Аурора Австралија",
+    "pan_left": "Пан лево",
+    "pan_right": "Панувајте десно",
+    "days_one": "ден",
+    "in_days_one": "за {days} ден",
+    "full_moon_in_one": "Полна месечина за {days} ден",
+    "full_moon_in_other": "Полна месечина за {days} дена"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "Наслов на картичката",
+    "placeholder_title": "Астрономски Сонце и Месечина",
+    "sun_entity": "Сонце ентитет",
+    "moon_entity": "Месечина (опционално)",
+    "placeholder_moon_entity": "сензор.месечина_фаза (автоматски)",
+    "moon_texture": "УРЛ на текстура на Месечината (вградена / „нема“ за вектор)",
+    "sun_texture": "УРЛ на текстура на сонце (вградена / „нема“ за вектор)",
+    "earth_texture": "URL-адреса на текстурата на Earth Horizon (вградена / „нема“ за вектор)",
+    "default_view": "Стандарден приказ",
+    "view_both_combined": "И двете (Сонце и Месечина)",
+    "view_sun_only": "Само сонце",
+    "view_moon_only": "Само Месечината",
+    "show_view_switcher": "Прикажи Префрлувач на приказ",
+    "show_heading_switcher": "Прикажи Префрлач на наслови",
+    "default_heading": "Стандарден наслов за гледање (0° север, 180° јужно)",
+    "show_milestones": "Прикажи пресвртници (подигнување/поставување)",
+    "show_stars": "Прикажи ноќни ѕвезди",
+    "show_constellations": "Проект вистински соѕвездија",
+    "show_constellation_lines": "Линии на соѕвездија",
+    "show_astronomical_events": "Лента за астрономски настани",
+    "show_aurora": "Прикажи Аурори (Северна / Јужна светлина)",
+    "aurora_demo_mode": "Аурора демо режим (тест)",
+    "aurora_entity": "Ентитет Аурора (опционално / автоматско)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "млада месечина",
+    "waxing_crescent": "Депилација полумесечина",
+    "first_quarter": "Прв квартал",
+    "waxing_gibbous": "Депилација на Gibbous",
+    "full_moon": "Полна месечина",
+    "waning_gibbous": "Вининг Гибус",
+    "last_quarter": "Последна четвртина",
+    "waning_crescent": "Слабена полумесечина"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Голема Мечка (Голема Урса)",
+      "label": "Голема Мечка"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "Малата Мечка и Поларис",
+      "label": "Мала Мечка"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "Касиопеја",
+      "label": "Касиопеја"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "Соѕвездието Орион",
+      "label": "Орион"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Летен триаголник и Лебед",
+      "label": "Летен триаголник"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Бик и Плејади (Седум сестри)",
+      "label": "Бик и Плејади"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "Близнаци",
+      "label": "Близнаци"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "Лео",
+      "label": "Лео"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "Канис мајор (Сириус)",
+      "label": "Сириус (Canis Major)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "Пегаз",
+      "label": "Пегаз"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Јужен крст (Крукс)",
+      "label": "Јужен крст"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "Венера (Вечерна ѕвезда)",
+      "label": "Венера"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "Јупитер",
+      "label": "Јупитер"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "Марс (Црвена планета)",
+      "label": "Марс"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Мартовска рамноденица",
+    "june_solstice": "Јунска краткоденица",
+    "september_equinox": "Септемвриска рамноденица",
+    "december_solstice": "Декемвриска краткоденица"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
+    "quadrantids": "Квадрантиди",
+    "lyrids": "Лириди",
     "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "perseids": "Персеиди",
+    "orionids": "Ориониди",
+    "leonids": "Леониди",
+    "geminids": "Геминиди",
+    "ursids": "Урсиди"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Целосно затемнување на Сонцето",
+      "partial_lunar": "Делумно затемнување на Месечината",
+      "annular_solar": "Прстенесто затемнување на Сонцето",
+      "great_total_solar": "Големо целосно затемнување на Сонцето",
+      "total_lunar_new_year": "Целосно затемнување на Месечината (Нова Година)",
+      "total_lunar": "Целосно затемнување на Месечината"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Европа / Гренланд / Шпанија",
+      "pacific_americas_europe": "Пацифик / Америка / Европа",
+      "south_america_antarctica": "Јужна Америка / Антарктик",
+      "mediterranean_north_africa_egypt": "Медитеранот / Северна Африка / Египет",
+      "globally_visible": "Глобално видливи",
+      "australia_new_zealand": "Австралија / Нов Зеланд",
+      "europe_africa_asia": "Европа / Африка / Азија",
+      "americas_europe_africa": "Америка / Европа / Африка"
     }
   }
 }

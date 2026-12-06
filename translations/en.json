@@ -45,7 +45,11 @@
     "aurora_borealis": "Aurora Borealis",
     "aurora_australis": "Aurora Australis",
     "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "pan_right": "Pan Right",
+    "days_one": "day",
+    "in_days_one": "in {days} day",
+    "full_moon_in_one": "Full moon in {days} day",
+    "full_moon_in_other": "Full moon in {days} days"
   },
   "editor": {
     "title": "Card Title",

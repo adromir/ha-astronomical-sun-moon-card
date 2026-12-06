@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
-    "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "title": "שמש וירח אסטרונומיים",
+    "view_both": "שניהם",
+    "view_sun": "שמש",
+    "view_moon": "ירח",
+    "sunrise": "זריחה",
+    "solar_noon": "צהריים סולארית",
+    "sunset": "שקיעה",
+    "sun_elevation": "גובה שמש",
+    "azimuth_direction": "אזימוט / כיוון",
+    "heading": "כותרת",
+    "above_horizon": "מעל האופק",
+    "below_horizon": "מתחת לאופק",
+    "daylight_remaining": "נותר אור יום",
+    "illumination": "הארה",
+    "illuminated": "מואר",
+    "moon_age": "עידן הירח",
+    "days": "ימים",
+    "days_short": "ד",
+    "days_old": "גיל ימים",
+    "next_full_moon": "ירח מלא הבא",
+    "full_moon_in": "ירח מלא פנימה",
+    "new_moon_in": "ירח חדש פנימה",
+    "north": "צפון",
+    "east": "מזרח",
+    "south": "דרום",
+    "west": "מערב",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "active": "פעיל",
+    "visibility": "נראות",
+    "today": "היום!",
+    "in_days": "תוך {days} ימים",
+    "peak_today": "שיא היום!",
+    "peak_in_days": "שיא בעוד 17ד {days}",
+    "active_peak_in": "פעיל (שיא ב-{days} ד')",
+    "meteor_shower": "מטר מטאורים",
+    "aurora_borealis": "זוהר בוראליס",
+    "aurora_australis": "אורורה אוסטרליס",
+    "pan_left": "פאן שמאלה",
+    "pan_right": "פאן ימינה",
+    "days_one": "יום",
+    "in_days_one": "תוך יום {days}",
+    "full_moon_in_one": "ירח מלא תוך יום אחד {days}",
+    "full_moon_in_other": "ירח מלא בעוד {days} ימים"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "כותרת הכרטיס",
+    "placeholder_title": "שמש וירח אסטרונומיים",
+    "sun_entity": "ישות שמש",
+    "moon_entity": "ישות ירח (אופציונלי)",
+    "placeholder_moon_entity": "sensor.moon_phase (אוטומטי)",
+    "moon_texture": "כתובת URL של מרקם ירח (מובנית / 'ללא' עבור וקטור)",
+    "sun_texture": "כתובת האתר של מרקם השמש (מובנית / 'ללא' עבור וקטור)",
+    "earth_texture": "כתובת URL של מרקם אופק של Earth (מובנית / 'ללא' עבור וקטור)",
+    "default_view": "תצוגת ברירת מחדל",
+    "view_both_combined": "שניהם (שמש וירח)",
+    "view_sun_only": "שמש בלבד",
+    "view_moon_only": "ירח בלבד",
+    "show_view_switcher": "הצג מחליף תצוגה",
+    "show_heading_switcher": "הצג את מחליף הכותרת",
+    "default_heading": "כיוון ברירת מחדל לצפייה (0° צפון, 180° דרום)",
+    "show_milestones": "הצג אבני דרך (עלייה/סט)",
+    "show_stars": "הצג כוכבי לילה",
+    "show_constellations": "פרויקט קונסטלציות אמיתיות",
+    "show_constellation_lines": "קווי כוכבים",
+    "show_astronomical_events": "סרט אירועים אסטרונומיים",
+    "show_aurora": "Show Auroras (זוהר צפוני / דרומי)",
+    "aurora_demo_mode": "מצב הדגמה של אורורה (בדיקה)",
+    "aurora_entity": "Aurora Entity (אופציונלי / אוטומטי)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "ירח חדש",
+    "waxing_crescent": "סהר שעווה",
+    "first_quarter": "רבעון ראשון",
+    "waxing_gibbous": "שעווה Gibbous",
+    "full_moon": "ירח מלא",
+    "waning_gibbous": "גיבוס דועך",
+    "last_quarter": "רבעון אחרון",
+    "waning_crescent": "סהר הולך ופוחת"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "הדובל הגדול (הדור הגדול)",
+      "label": "דיפר גדול"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "דיפר קטן ופולאריס",
+      "label": "דיפר קטן"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "קסיופיאה",
+      "label": "קסיופיאה"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "קבוצת כוכבים אוריון",
+      "label": "אוריון"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "משולש קיץ וסיגנוס",
+      "label": "משולש קיץ"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "מזל שור ופליאדות (שבע אחיות)",
+      "label": "מזל שור ופליאדות"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "מזל תאומים",
+      "label": "מזל תאומים"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "אריה",
+      "label": "אריה"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "קאניס מייג'ור (סיריוס)",
+      "label": "סיריוס (קאניס מייג'ור)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "פגסוס",
+      "label": "פגסוס"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "הצלב הדרומי (Crux)",
+      "label": "צלב דרום"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "ונוס (כוכב ערב)",
+      "label": "ונוס"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "יופיטר",
+      "label": "יופיטר"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "מאדים (כוכב הלכת האדום)",
+      "label": "מאדים"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "שוויון מרץ",
+    "june_solstice": "יוני היפוך",
+    "september_equinox": "שוויון ספטמבר",
+    "december_solstice": "היפוך דצמבר"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
-    "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "quadrantids": "מרובעים",
+    "lyrids": "לירידים",
+    "eta_aquariids": "אטה אקווריידים",
+    "perseids": "פרסידים",
+    "orionids": "אוריונידים",
+    "leonids": "ליאונידים",
+    "geminids": "תאומים",
+    "ursids": "אורסידס"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "ליקוי חמה מוחלט",
+      "partial_lunar": "ליקוי ירח חלקי",
+      "annular_solar": "ליקוי חמה טבעתי",
+      "great_total_solar": "ליקוי חמה מלא גדול",
+      "total_lunar_new_year": "ליקוי ירח מוחלט (ראש השנה)",
+      "total_lunar": "ליקוי ירח מוחלט"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "אירופה / גרינלנד / ספרד",
+      "pacific_americas_europe": "האוקיינוס השקט / אמריקה / אירופה",
+      "south_america_antarctica": "דרום אמריקה / אנטארקטיקה",
+      "mediterranean_north_africa_egypt": "הים התיכון / צפון אפריקה / מצרים",
+      "globally_visible": "גלוי גלובלי",
+      "australia_new_zealand": "אוסטרליה / ניו זילנד",
+      "europe_africa_asia": "אירופה / אפריקה / אסיה",
+      "americas_europe_africa": "אמריקה / אירופה / אפריקה"
     }
   }
 }

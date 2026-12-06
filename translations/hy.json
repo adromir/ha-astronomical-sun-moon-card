@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
-    "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "title": "Աստղագիտական Արև և Լուսին",
+    "view_both": "Երկուսն էլ",
+    "view_sun": "Արև",
+    "view_moon": "Լուսին",
+    "sunrise": "Արեւածագ",
+    "solar_noon": "Արևային կեսօր",
+    "sunset": "Մայրամուտ",
+    "sun_elevation": "Արևի բարձրացում",
+    "azimuth_direction": "Ազիմուտ / Ուղղություն",
+    "heading": "Վերնագիր",
+    "above_horizon": "Հորիզոնից վեր",
+    "below_horizon": "Հորիզոնից ներքև",
+    "daylight_remaining": "Մնացել է ցերեկային լույս",
+    "illumination": "Լուսավորություն",
+    "illuminated": "Լուսավորված",
+    "moon_age": "Լուսնի դարաշրջան",
+    "days": "օրեր",
+    "days_short": "դ",
+    "days_old": "օրական տարիք",
+    "next_full_moon": "Հաջորդ Լիալուսին",
+    "full_moon_in": "Լրիվ լուսին",
+    "new_moon_in": "Նոր լուսնի մեջ",
+    "north": "Հյուսիսային",
+    "east": "Արևելք",
+    "south": "Հարավ",
+    "west": "Արեւմուտք",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "active": "ակտիվ",
+    "visibility": "Տեսանելիություն",
+    "today": "Այսօր!",
+    "in_days": "{days} օրում",
+    "peak_today": "Պիկ այսօր!",
+    "peak_in_days": "Պիկ {days} դ",
+    "active_peak_in": "Ակտիվ (գագաթնակետը {days} օրում)",
+    "meteor_shower": "Երկնաքարային ցնցուղ",
+    "aurora_borealis": "Ավրորա Բորեալիս",
+    "aurora_australis": "Ավրորա Ավստրալիս",
+    "pan_left": "Տապակել ձախ",
+    "pan_right": "Pan Right",
+    "days_one": "օր",
+    "in_days_one": "{days} օրում",
+    "full_moon_in_one": "Լիալուսին {days} օրում",
+    "full_moon_in_other": "Լիալուսին {days} օրում"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
+    "title": "Քարտի անվանումը",
+    "placeholder_title": "Աստղագիտական Արև և Լուսին",
+    "sun_entity": "Արև էություն",
+    "moon_entity": "Լուսնի էություն (ըստ ցանկության)",
+    "placeholder_moon_entity": "sensor.moon_phase (ավտոմատ)",
+    "moon_texture": "Լուսնի հյուսվածքի URL (ներկառուցված / «ոչ մեկը» վեկտորի համար)",
+    "sun_texture": "Արևի հյուսվածքի URL (ներկառուցված / «ոչ մեկը» վեկտորի համար)",
+    "earth_texture": "Earth Horizon Texture URL (ներկառուցված / «ոչ մեկը» վեկտորի համար)",
+    "default_view": "Կանխադրված դիտում",
+    "view_both_combined": "Երկուսն էլ (Արև և Լուսին)",
+    "view_sun_only": "Միայն արև",
+    "view_moon_only": "Միայն լուսին",
+    "show_view_switcher": "Ցուցադրել View Switcher-ը",
+    "show_heading_switcher": "Ցույց տալ վերնագրի փոխարկիչը",
+    "default_heading": "Կանխադրված դիտման վերնագիր (0° հյուսիս, 180° հարավ)",
+    "show_milestones": "Ցույց տալ նշաձողերը (բարձրացում/տեղադրում)",
+    "show_stars": "Ցույց տալ Գիշերային աստղերը",
     "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "show_constellation_lines": "Համաստեղության գծեր",
+    "show_astronomical_events": "Աստղագիտական իրադարձությունների ժապավեն",
+    "show_aurora": "Ցույց տալ Ավրորա (Հյուսիսային / Հարավային լույսեր)",
+    "aurora_demo_mode": "Ավրորա դեմո ռեժիմ (փորձարկում)",
+    "aurora_entity": "Aurora Entity (ըստ ցանկության / ավտոմատ)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "Նոր Լուսին",
+    "waxing_crescent": "Էպիլյացիոն կիսալուսին",
+    "first_quarter": "Առաջին եռամսյակ",
+    "waxing_gibbous": "Էպիլյացիա Gibbous",
+    "full_moon": "Լիալուսին",
+    "waning_gibbous": "Ունինգ Գիբուս",
+    "last_quarter": "Վերջին եռամսյակ",
+    "waning_crescent": "Թուլացող կիսալուսին"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Մեծ արջ (Ursa Major)",
+      "label": "Մեծ արջ"
     },
     "ursa_minor": {
       "title": "Little Dipper & Polaris",
       "label": "Little Dipper"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "Կասիոպեա",
+      "label": "Կասիոպեա"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "Օրիոնի համաստեղություն",
+      "label": "Օրիոն"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Ամառային եռանկյունի և սագնուս",
+      "label": "Ամառային եռանկյունի"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Ցուլ և Պլեյադներ (Յոթ քույրեր)",
+      "label": "Ցուլ և Պլեյադներ"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "Երկվորյակներ",
+      "label": "Երկվորյակներ"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "Լեո",
+      "label": "Լեո"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "Canis Major (Սիրիուս)",
+      "label": "Սիրիուս (Canis Major)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "Պեգասուս",
+      "label": "Պեգասուս"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Հարավային խաչ (Crux)",
+      "label": "Հարավային խաչ"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "Վեներա (Երեկոյան աստղ)",
+      "label": "Վեներա"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "Յուպիտեր",
+      "label": "Յուպիտեր"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "Մարս (Կարմիր մոլորակ)",
+      "label": "Մարս"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Մարտի գիշերահավասար",
+    "june_solstice": "Հունիսյան արևադարձ",
+    "september_equinox": "Սեպտեմբերյան գիշերահավասար",
+    "december_solstice": "Դեկտեմբերյան արևադարձ"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
+    "quadrantids": "Քառակուսիներ",
+    "lyrids": "Լիրիդներ",
     "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "perseids": "Պերսեիդներ",
+    "orionids": "Օրիոնիդներ",
+    "leonids": "Լեոնիդներ",
+    "geminids": "Երկվորյակներ",
+    "ursids": "Ուրսիդներ"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Արեգակի ամբողջական խավարում",
+      "partial_lunar": "Լուսնի մասնակի խավարում",
+      "annular_solar": "Օղակաձև արևի խավարում",
+      "great_total_solar": "Մեծ ընդհանուր արևի խավարում",
+      "total_lunar_new_year": "Լուսնի ամբողջական խավարում (Ամանոր)",
+      "total_lunar": "Լուսնի ամբողջական խավարում"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Եվրոպա / Գրենլանդիա / Իսպանիա",
+      "pacific_americas_europe": "Խաղաղ օվկիանոս / Ամերիկա / Եվրոպա",
+      "south_america_antarctica": "Հարավային Ամերիկա / Անտարկտիկա",
+      "mediterranean_north_africa_egypt": "Միջերկրական / Հյուսիսային Աֆրիկա / Եգիպտոս",
+      "globally_visible": "Գլոբալ տեսանելի",
+      "australia_new_zealand": "Ավստրալիա / Նոր Զելանդիա",
+      "europe_africa_asia": "Եվրոպա / Աֆրիկա / Ասիա",
+      "americas_europe_africa": "Ամերիկա / Եվրոպա / Աֆրիկա"
     }
   }
 }

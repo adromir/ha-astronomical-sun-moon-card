@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "Astronoomiline päike ja kuu",
+    "view_both": "Mõlemad",
+    "view_sun": "Päike",
+    "view_moon": "Kuu",
+    "sunrise": "Päikesetõus",
+    "solar_noon": "Päikeseline keskpäev",
+    "sunset": "Päikeseloojang",
+    "sun_elevation": "Päikese kõrgus",
+    "azimuth_direction": "Asimuut / suund",
+    "heading": "Pealkiri",
+    "above_horizon": "Horisondi kohal",
+    "below_horizon": "Horisondi all",
+    "daylight_remaining": "Päevavalgus alles",
+    "illumination": "Valgustus",
+    "illuminated": "Valgustatud",
+    "moon_age": "Kuu ajastu",
+    "days": "päevadel",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "päeva vanus",
+    "next_full_moon": "Järgmine täiskuu",
+    "full_moon_in": "Täiskuu sisse",
+    "new_moon_in": "Noorkuu sisse",
+    "north": "Põhja",
+    "east": "Ida",
+    "south": "Lõuna",
+    "west": "läänes",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,82 +34,86 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
+    "active": "aktiivne",
+    "visibility": "Nähtavus",
+    "today": "Täna!",
+    "in_days": "{days} päeva jooksul",
+    "peak_today": "Tipp täna!",
+    "peak_in_days": "Tipp {days} p",
+    "active_peak_in": "Aktiivne (tipp {days} päeva pärast)",
+    "meteor_shower": "Meteoorivihm",
     "aurora_borealis": "Aurora Borealis",
     "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "pan_left": "Pan Vasakule",
+    "pan_right": "Pan paremale",
+    "days_one": "päeval",
+    "in_days_one": "{days} päeva jooksul",
+    "full_moon_in_one": "Täiskuu {days} päeva pärast",
+    "full_moon_in_other": "Täiskuu {days} päeva pärast"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
+    "title": "Kaardi pealkiri",
+    "placeholder_title": "Astronoomiline päike ja kuu",
+    "sun_entity": "Päikese üksus",
+    "moon_entity": "Kuu olem (valikuline)",
+    "placeholder_moon_entity": "sensor.moon_phase (automaatne)",
+    "moon_texture": "Kuu tekstuuri URL (sisseehitatud / vektori jaoks puudub)",
+    "sun_texture": "Sun Texture URL (sisseehitatud / \"puudub\" vektori jaoks)",
+    "earth_texture": "Earth Horizon Texture URL (sisseehitatud / \"puudub\" vektori jaoks)",
+    "default_view": "Vaikevaade",
+    "view_both_combined": "Mõlemad (päike ja kuu)",
+    "view_sun_only": "Ainult päike",
+    "view_moon_only": "Ainult Kuu",
+    "show_view_switcher": "Kuva vaate vahetaja",
+    "show_heading_switcher": "Näita pealkirja vahetajat",
+    "default_heading": "Vaikimisi vaatamise suund (0° põhja, 180° lõuna)",
+    "show_milestones": "Kuva verstapostid (tõus/määramine)",
     "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "show_constellations": "Projekt Real Constelations",
+    "show_constellation_lines": "Tähtkuju jooned",
+    "show_astronomical_events": "Astronoomiliste sündmuste lint",
+    "show_aurora": "Näita aurorasid (virmalised/lõunatuled)",
+    "aurora_demo_mode": "Aurora demorežiim (test)",
+    "aurora_entity": "Aurora üksus (valikuline / automaatne)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "Noorkuu",
+    "waxing_crescent": "Kasvav poolkuu",
+    "first_quarter": "Esimene kvartal",
+    "waxing_gibbous": "Vahatamine Gibbous",
+    "full_moon": "Täiskuu",
+    "waning_gibbous": "Kahanev Gibbous",
+    "last_quarter": "Eelmine kvartal",
+    "waning_crescent": "Kahanev poolkuu"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Suur Vanker (Ursa Major)",
+      "label": "Suur Vanker"
     },
     "ursa_minor": {
       "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "label": "Väike Vanker"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "Kassiopeia",
+      "label": "Kassiopeia"
     },
     "orion": {
-      "title": "Orion Constellation",
+      "title": "Orioni tähtkuju",
       "label": "Orion"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Suvekolmnurk ja Cygnus",
+      "label": "Suvine kolmnurk"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Sõnn ja Plejaad (Seitse õde)",
+      "label": "Sõnn ja Plejaad"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "Kaksikud",
+      "label": "Kaksikud"
     },
     "leo": {
       "title": "Leo",
@@ -124,58 +128,58 @@
       "label": "Pegasus"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Lõunarist (Crux)",
+      "label": "Lõuna rist"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "Veenus (Õhtutäht)",
+      "label": "Veenus"
     },
     "jupiter": {
       "title": "Jupiter",
       "label": "Jupiter"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "Marss (Punane planeet)",
+      "label": "Marss"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "märtsi pööripäev",
+    "june_solstice": "juuni pööripäev",
+    "september_equinox": "septembri pööripäev",
+    "december_solstice": "detsembri pööripäev"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
+    "quadrantids": "Kvadrantiidid",
+    "lyrids": "Lüürid",
     "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "perseids": "Perseidid",
+    "orionids": "Orioniidid",
+    "leonids": "Leoniidid",
+    "geminids": "Geminiidid",
+    "ursids": "Ursid"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Täielik päikesevarjutus",
+      "partial_lunar": "Osaline kuuvarjutus",
+      "annular_solar": "Rõngakujuline päikesevarjutus",
+      "great_total_solar": "Suurepärane täielik päikesevarjutus",
+      "total_lunar_new_year": "Täielik kuuvarjutus (uusaasta)",
+      "total_lunar": "Täielik kuuvarjutus"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Euroopa / Gröönimaa / Hispaania",
+      "pacific_americas_europe": "Vaikne ookean / Ameerika / Euroopa",
+      "south_america_antarctica": "Lõuna-Ameerika / Antarktika",
+      "mediterranean_north_africa_egypt": "Vahemeri / Põhja-Aafrika / Egiptus",
+      "globally_visible": "Globaalselt nähtav",
+      "australia_new_zealand": "Austraalia / Uus-Meremaa",
+      "europe_africa_asia": "Euroopa / Aafrika / Aasia",
+      "americas_europe_africa": "Ameerika / Euroopa / Aafrika"
     }
   }
 }

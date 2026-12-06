@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "Astronomische zon en maan",
+    "view_both": "Beide",
+    "view_sun": "Zon",
+    "view_moon": "Maan",
+    "sunrise": "Zonsopgang",
+    "solar_noon": "Zonne-middag",
+    "sunset": "Zonsondergang",
+    "sun_elevation": "Zonhoogte",
+    "azimuth_direction": "Azimut / Richting",
+    "heading": "Rubriek",
+    "above_horizon": "Boven horizon",
+    "below_horizon": "Onder de horizon",
+    "daylight_remaining": "Resterend daglicht",
+    "illumination": "Verlichting",
+    "illuminated": "Verlicht",
+    "moon_age": "Maan tijdperk",
+    "days": "dagen",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "dagen oud",
+    "next_full_moon": "Volgende Volle Maan",
+    "full_moon_in": "Volle maan binnen",
+    "new_moon_in": "Nieuwe maan binnen",
+    "north": "Noord",
+    "east": "Oost",
+    "south": "Zuid",
+    "west": "Westen",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,89 +34,93 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
+    "active": "actief",
+    "visibility": "Zichtbaarheid",
+    "today": "Vandaag!",
+    "in_days": "binnen {days} dagen",
+    "peak_today": "Piek vandaag!",
+    "peak_in_days": "Piek in 17d {days}",
+    "active_peak_in": "Actief (piek in 17d) {days}",
+    "meteor_shower": "Meteorenregen",
     "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "aurora_australis": "Aurora Australië",
+    "pan_left": "Pan naar links",
+    "pan_right": "Pan naar rechts",
+    "days_one": "dag",
+    "in_days_one": "binnen {days} dag",
+    "full_moon_in_one": "Volle maan in {days} dag",
+    "full_moon_in_other": "Volle maan over {days} dagen"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "Kaarttitel",
+    "placeholder_title": "Astronomische zon en maan",
+    "sun_entity": "Zon entiteit",
+    "moon_entity": "Maanentiteit (optioneel)",
+    "placeholder_moon_entity": "sensor.moon_phase (automatisch)",
+    "moon_texture": "Maantextuur-URL (ingebouwd / 'geen' voor vector)",
+    "sun_texture": "Sun Texture-URL (ingebouwd / 'geen' voor vector)",
+    "earth_texture": "Earth Horizon Texture-URL (ingebouwd / 'geen' voor vector)",
+    "default_view": "Standaardweergave",
+    "view_both_combined": "Beide (zon en maan)",
+    "view_sun_only": "Alleen zon",
+    "view_moon_only": "Alleen maan",
+    "show_view_switcher": "Toon weergavewisselaar",
+    "show_heading_switcher": "Toon koerswisselaar",
+    "default_heading": "Standaard kijkrichting (0° Noord, 180° Zuid)",
+    "show_milestones": "Mijlpalen weergeven (stijging/ondergang)",
+    "show_stars": "Nachtsterren tonen",
+    "show_constellations": "Project Echte Sterrenbeelden",
+    "show_constellation_lines": "Sterrenbeeld lijnen",
+    "show_astronomical_events": "Lint voor astronomische gebeurtenissen",
+    "show_aurora": "Aurora's (noord-/zuidlicht) tonen",
+    "aurora_demo_mode": "Aurora-demomodus (test)",
+    "aurora_entity": "Aurora Entiteit (optioneel / automatisch)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "Nieuwe Maan",
+    "waxing_crescent": "Wassende halve maan",
+    "first_quarter": "Eerste kwartaal",
+    "waxing_gibbous": "Gibbous in de was zetten",
+    "full_moon": "Volle Maan",
+    "waning_gibbous": "Afnemende Gibbous",
+    "last_quarter": "Laatste kwartaal",
+    "waning_crescent": "Afnemende halve maan"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Grote Beer (Ursa Major)",
+      "label": "Grote dipper"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "Kleine Beer en Polaris",
+      "label": "Kleine dipper"
     },
     "cassiopeia": {
       "title": "Cassiopeia",
       "label": "Cassiopeia"
     },
     "orion": {
-      "title": "Orion Constellation",
+      "title": "Orion-sterrenbeeld",
       "label": "Orion"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Zomerdriehoek & Cygnus",
+      "label": "Zomerdriehoek"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Stier en Pleiaden (Zeven Zusters)",
+      "label": "Stier & Pleiaden"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "Tweeling",
+      "label": "Tweeling"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "Leeuw",
+      "label": "Leeuw"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
+      "title": "Grote Hond (Sirius)",
       "label": "Sirius (Canis Major)"
     },
     "pegasus": {
@@ -124,13 +128,13 @@
       "label": "Pegasus"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Zuiderkruis (Crux)",
+      "label": "Zuiderkruis"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
+      "title": "Venus (Avondster)",
       "label": "Venus"
     },
     "jupiter": {
@@ -138,44 +142,44 @@
       "label": "Jupiter"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
+      "title": "Mars (rode planeet)",
       "label": "Mars"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Maart Equinox",
+    "june_solstice": "Juni zonnewende",
+    "september_equinox": "September-Equinox",
+    "december_solstice": "De zonnewende van december"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
-    "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "quadrantids": "Kwadranten",
+    "lyrids": "Lyriden",
+    "eta_aquariids": "Eta Aquariden",
+    "perseids": "Perseïden",
+    "orionids": "Orioniden",
+    "leonids": "Leoniden",
+    "geminids": "Geminiden",
+    "ursids": "Ursiden"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Totale zonsverduistering",
+      "partial_lunar": "Gedeeltelijke maansverduistering",
+      "annular_solar": "Ringvormige zonsverduistering",
+      "great_total_solar": "Grote totale zonsverduistering",
+      "total_lunar_new_year": "Totale maansverduistering (nieuwjaar)",
+      "total_lunar": "Totale maansverduistering"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Europa / Groenland / Spanje",
+      "pacific_americas_europe": "Stille Oceaan / Amerika / Europa",
+      "south_america_antarctica": "Zuid-Amerika/Antarctica",
+      "mediterranean_north_africa_egypt": "Middellandse Zee / Noord-Afrika / Egypte",
+      "globally_visible": "Wereldwijd zichtbaar",
+      "australia_new_zealand": "Australië/Nieuw-Zeeland",
+      "europe_africa_asia": "Europa / Afrika / Azië",
+      "americas_europe_africa": "Amerika / Europa / Afrika"
     }
   }
 }

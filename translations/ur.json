@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "فلکیاتی سورج اور چاند",
+    "view_both": "دونوں",
+    "view_sun": "سورج",
+    "view_moon": "چاند",
+    "sunrise": "طلوع آفتاب",
+    "solar_noon": "شمسی دوپہر",
+    "sunset": "غروب آفتاب",
+    "sun_elevation": "سورج کی بلندی",
+    "azimuth_direction": "Azimuth / سمت",
+    "heading": "سرخی",
+    "above_horizon": "افق کے اوپر",
+    "below_horizon": "افق کے نیچے",
+    "daylight_remaining": "دن کی روشنی باقی ہے۔",
+    "illumination": "روشنی",
+    "illuminated": "روشن",
+    "moon_age": "چاند کی عمر",
+    "days": "دن",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "دن کی عمر",
+    "next_full_moon": "اگلا پورا چاند",
+    "full_moon_in": "میں پورا چاند",
+    "new_moon_in": "میں نیا چاند",
+    "north": "شمال",
+    "east": "مشرق",
+    "south": "جنوبی",
+    "west": "مغرب",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,119 +34,123 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "active": "فعال",
+    "visibility": "مرئیت",
+    "today": "آج!",
+    "in_days": "{days} دنوں میں",
+    "peak_today": "چوٹی آج!",
+    "peak_in_days": "17d میں چوٹی {days}",
+    "active_peak_in": "فعال (17d میں چوٹی) {days}",
+    "meteor_shower": "میٹیور شاور",
+    "aurora_borealis": "ارورہ بوریلیس",
+    "aurora_australis": "ارورہ آسٹریلیا",
+    "pan_left": "بائیں پین کریں۔",
+    "pan_right": "پین رائٹ",
+    "days_one": "دن",
+    "in_days_one": "{days} دن میں",
+    "full_moon_in_one": "{days} دن میں پورا چاند",
+    "full_moon_in_other": "{days} دنوں میں پورا چاند"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "کارڈ کا عنوان",
+    "placeholder_title": "فلکیاتی سورج اور چاند",
+    "sun_entity": "سورج کی ہستی",
+    "moon_entity": "چاند کی ہستی (اختیاری)",
+    "placeholder_moon_entity": "sensor.moon_phase (خودکار)",
+    "moon_texture": "Moon Texture URL (بلٹ ان / 'کوئی نہیں' ویکٹر کے لیے)",
+    "sun_texture": "Sun Texture URL (بلٹ ان / 'کوئی نہیں' ویکٹر کے لیے)",
+    "earth_texture": "ارتھ ہورائزن ٹیکسچر یو آر ایل (بلٹ ان / ویکٹر کے لیے 'کوئی نہیں')",
+    "default_view": "ڈیفالٹ ویو",
+    "view_both_combined": "دونوں (سورج اور چاند)",
+    "view_sun_only": "صرف سورج",
+    "view_moon_only": "صرف چاند",
+    "show_view_switcher": "ویو سوئچر دکھائیں۔",
+    "show_heading_switcher": "ہیڈنگ سوئچر دکھائیں۔",
+    "default_heading": "پہلے سے طے شدہ دیکھنے کی سرخی (0° شمال، 180° جنوب)",
+    "show_milestones": "سنگ میل دکھائیں (اضافہ/سیٹ)",
+    "show_stars": "رات کے ستارے دکھائیں۔",
+    "show_constellations": "پروجیکٹ اصلی نکشتر",
+    "show_constellation_lines": "نکشتر کی لکیریں۔",
+    "show_astronomical_events": "فلکیاتی واقعات کا ربن",
+    "show_aurora": "Auroras دکھائیں (شمالی / جنوبی روشنی)",
+    "aurora_demo_mode": "ارورہ ڈیمو موڈ (ٹیسٹ)",
+    "aurora_entity": "ارورہ ہستی (اختیاری / آٹو)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
+    "new_moon": "نیا چاند",
+    "waxing_crescent": "ویکسنگ کریسنٹ",
+    "first_quarter": "پہلی سہ ماہی",
     "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
+    "full_moon": "پورا چاند",
     "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "last_quarter": "آخری سہ ماہی",
+    "waning_crescent": "ڈھلتا ہوا کریسنٹ"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "بگ ڈپر (ارسا میجر)",
+      "label": "بڑا ڈپر"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "لٹل ڈپر اور پولارس",
+      "label": "لٹل ڈپر"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "کیسیوپیا",
+      "label": "کیسیوپیا"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "اورین برج",
+      "label": "اورین"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "سمر ٹرائنگل اور سائگنس",
+      "label": "سمر ٹرائنگل"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "ورشب اور پلیائیڈس (سات بہنیں)",
+      "label": "ٹورس اینڈ پلیڈیز"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "جیمنی",
+      "label": "جیمنی"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "لیو",
+      "label": "لیو"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "کینس میجر (سیریس)",
+      "label": "سیریس (کینیس میجر)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "پیگاسس",
+      "label": "پیگاسس"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "سدرن کراس (کرکس)",
+      "label": "سدرن کراس"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "زہرہ (شام کا ستارہ)",
+      "label": "زہرہ"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "مشتری",
+      "label": "مشتری"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "مریخ (سرخ سیارہ)",
+      "label": "مریخ"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "مارچ ایکوینوکس",
+    "june_solstice": "جون سولسٹیس",
+    "september_equinox": "ستمبر ایکوینوکس",
+    "december_solstice": "دسمبر سولسٹیس"
   },
   "meteor_showers": {
     "quadrantids": "Quadrantids",
@@ -154,28 +158,28 @@
     "eta_aquariids": "Eta Aquariids",
     "perseids": "Perseids",
     "orionids": "Orionids",
-    "leonids": "Leonids",
+    "leonids": "لیونیڈس",
     "geminids": "Geminids",
     "ursids": "Ursids"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "مکمل سورج گرہن",
+      "partial_lunar": "جزوی چاند گرہن",
+      "annular_solar": "کنارہ دار سورج گرہن",
+      "great_total_solar": "عظیم مکمل سورج گرہن",
+      "total_lunar_new_year": "مکمل چاند گرہن (نئے سال)",
+      "total_lunar": "مکمل چاند گرہن"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "یورپ/گرین لینڈ/اسپین",
+      "pacific_americas_europe": "پیسیفک/امریکہ/یورپ",
+      "south_america_antarctica": "جنوبی امریکہ/انٹارکٹیکا۔",
+      "mediterranean_north_africa_egypt": "بحیرہ روم / شمالی افریقہ / مصر",
+      "globally_visible": "عالمی سطح پر دکھائی دینے والا",
+      "australia_new_zealand": "آسٹریلیا/نیوزی لینڈ",
+      "europe_africa_asia": "یورپ/افریقہ/ایشیا",
+      "americas_europe_africa": "امریکہ/یورپ/افریقہ"
     }
   }
 }

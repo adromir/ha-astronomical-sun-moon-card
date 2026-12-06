@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
+    "title": "Stjörnufræðileg sól og tungl",
+    "view_both": "Bæði",
     "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "view_moon": "Tungl",
+    "sunrise": "Sólarupprás",
+    "solar_noon": "Sólarhádegi",
+    "sunset": "Sólsetur",
+    "sun_elevation": "Sólarhækkun",
+    "azimuth_direction": "Azimuth / Stefna",
+    "heading": "Fyrirsögn",
+    "above_horizon": "Fyrir ofan sjóndeildarhringinn",
+    "below_horizon": "Fyrir neðan sjóndeildarhring",
+    "daylight_remaining": "Dagsbirta eftir",
+    "illumination": "Lýsing",
+    "illuminated": "Upplýst",
+    "moon_age": "Tunglöld",
+    "days": "daga",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "daga aldur",
+    "next_full_moon": "Næsta fullt tungl",
+    "full_moon_in": "Fullt tungl inn",
+    "new_moon_in": "Nýtt tungl inn",
+    "north": "Norður",
+    "east": "Austur",
+    "south": "Suður",
+    "west": "Vestur",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,77 +34,81 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
+    "active": "virkur",
+    "visibility": "Skyggni",
+    "today": "Í dag!",
+    "in_days": "á {days} dögum",
+    "peak_today": "Hámark í dag!",
+    "peak_in_days": "Hámarki eftir 17d {days}",
+    "active_peak_in": "Virkur (hámarki í 17d) {days}",
+    "meteor_shower": "Loftsteinaskúr",
     "aurora_borealis": "Aurora Borealis",
     "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "pan_left": "Pan til vinstri",
+    "pan_right": "Panta Hægri",
+    "days_one": "dag",
+    "in_days_one": "á {days} degi",
+    "full_moon_in_one": "Fullt tungl eftir {days} dag",
+    "full_moon_in_other": "Fullt tungl eftir {days} daga"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
+    "title": "Titill korts",
+    "placeholder_title": "Stjörnufræðileg sól og tungl",
     "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
+    "moon_entity": "Moon Entity (valfrjálst)",
+    "placeholder_moon_entity": "sensor.moon_phase (sjálfvirkt)",
+    "moon_texture": "Moon Texture URL (innbyggður / 'enginn' fyrir vektor)",
+    "sun_texture": "Sun Texture URL (innbyggður / 'enginn' fyrir vektor)",
+    "earth_texture": "Earth Horizon Texture URL (innbyggður / 'enginn' fyrir vektor)",
+    "default_view": "Sjálfgefin útsýni",
+    "view_both_combined": "Bæði (sól og tungl)",
+    "view_sun_only": "Aðeins sól",
+    "view_moon_only": "Aðeins tungl",
+    "show_view_switcher": "Sýna View Switcher",
+    "show_heading_switcher": "Sýna stefnuskipti",
+    "default_heading": "Sjálfgefin skoðunarstefna (0° norður, 180° suður)",
+    "show_milestones": "Sýna áfangar (hækka/hækka)",
+    "show_stars": "Sýndu Night Stars",
     "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "show_constellation_lines": "Stjörnumerki línur",
+    "show_astronomical_events": "Stjörnufræðilegir atburðir borði",
+    "show_aurora": "Sýna norðurljós (norður- / suðurljós)",
+    "aurora_demo_mode": "Aurora Demo Mode (prófun)",
+    "aurora_entity": "Aurora Entity (valfrjálst / sjálfvirkt)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "Nýtt tungl",
+    "waxing_crescent": "Vaxandi hálfmáni",
+    "first_quarter": "Fyrsta ársfjórðung",
+    "waxing_gibbous": "Vaxandi Gibbous",
+    "full_moon": "Fullt tungl",
+    "waning_gibbous": "Dvínandi Gibbous",
+    "last_quarter": "Síðasta ársfjórðung",
+    "waning_crescent": "Minnkandi hálfmáni"
   },
   "constellations": {
     "ursa_major": {
       "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "label": "Stóri dýpi"
     },
     "ursa_minor": {
       "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "label": "Litla dýfa"
     },
     "cassiopeia": {
       "title": "Cassiopeia",
       "label": "Cassiopeia"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "Óríon stjörnumerki",
+      "label": "Óríon"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Sumarþríhyrningur & Cygnus",
+      "label": "Sumarþríhyrningur"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
+      "title": "Taurus & Pleiades (Sjö systur)",
       "label": "Taurus & Pleiades"
     },
     "gemini": {
@@ -112,8 +116,8 @@
       "label": "Gemini"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "Leó",
+      "label": "Leó"
     },
     "canis_major": {
       "title": "Canis Major (Sirius)",
@@ -124,58 +128,58 @@
       "label": "Pegasus"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Suðurkross (Crux)",
+      "label": "Suðurkross"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
+      "title": "Venus (kvöldstjarna)",
       "label": "Venus"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "Júpíter",
+      "label": "Júpíter"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
+      "title": "Mars (Rauð pláneta)",
       "label": "Mars"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Mars jafndægur",
+    "june_solstice": "júní sólstöður",
+    "september_equinox": "september Equinox",
+    "december_solstice": "desember sólstöður"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
+    "quadrantids": "Fjórðungar",
     "lyrids": "Lyrids",
     "eta_aquariids": "Eta Aquariids",
     "perseids": "Perseids",
     "orionids": "Orionids",
     "leonids": "Leonids",
-    "geminids": "Geminids",
+    "geminids": "Tvíburar",
     "ursids": "Ursids"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Algjör sólmyrkvi",
+      "partial_lunar": "Tunglmyrkvi að hluta",
+      "annular_solar": "Hringlaga sólmyrkvi",
+      "great_total_solar": "Mikill alger sólmyrkvi",
+      "total_lunar_new_year": "Algjör tunglmyrkvi (nýár)",
+      "total_lunar": "Algjör tunglmyrkvi"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Evrópa / Grænland / Spánn",
+      "pacific_americas_europe": "Kyrrahaf / Ameríka / Evrópa",
+      "south_america_antarctica": "Suður Ameríka / Suðurskautslandið",
+      "mediterranean_north_africa_egypt": "Miðjarðarhaf / Norður-Afríka / Egyptaland",
+      "globally_visible": "Á heimsvísu sýnilegt",
+      "australia_new_zealand": "Ástralía / Nýja Sjáland",
+      "europe_africa_asia": "Evrópa / Afríka / Asía",
+      "americas_europe_africa": "Ameríka / Evrópa / Afríka"
     }
   }
 }

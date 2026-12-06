@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "জ্যোতির্বিজ্ঞানের সূর্য ও চাঁদ",
+    "view_both": "উভয়",
+    "view_sun": "সূর্য",
+    "view_moon": "চাঁদ",
+    "sunrise": "সূর্যোদয়",
+    "solar_noon": "সৌর দুপুর",
+    "sunset": "সূর্যাস্ত",
+    "sun_elevation": "সূর্যের উচ্চতা",
+    "azimuth_direction": "আজিমুথ / দিকনির্দেশ",
+    "heading": "শিরোনাম",
+    "above_horizon": "দিগন্তের উপরে",
+    "below_horizon": "দিগন্তের নিচে",
+    "daylight_remaining": "দিনের আলো বাকি",
+    "illumination": "আলোকসজ্জা",
+    "illuminated": "আলোকিত",
+    "moon_age": "চাঁদ বয়স",
+    "days": "দিন",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "দিন বয়স",
+    "next_full_moon": "পরবর্তী পূর্ণিমা",
+    "full_moon_in": "মধ্যে পূর্ণিমা",
+    "new_moon_in": "নতুন চাঁদ",
+    "north": "উত্তর",
+    "east": "পূর্ব",
+    "south": "দক্ষিণ",
+    "west": "পশ্চিম",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "active": "সক্রিয়",
+    "visibility": "দৃশ্যমানতা",
+    "today": "আজকে !",
+    "in_days": "{days} দিনের মধ্যে",
+    "peak_today": "আজ পিক!",
+    "peak_in_days": "17d-এ সর্বোচ্চ {days}",
+    "active_peak_in": "সক্রিয় (17d-এ সর্বোচ্চ) {days}",
+    "meteor_shower": "উল্কা ঝরনা",
+    "aurora_borealis": "অরোরা বোরিয়ালিস",
+    "aurora_australis": "অরোরা অস্ট্রেলিয়া",
+    "pan_left": "প্যান বাম",
+    "pan_right": "ডানদিকে প্যান করুন",
+    "days_one": "দিন",
+    "in_days_one": "{days} দিনের মধ্যে",
+    "full_moon_in_one": "{days} দিনে পূর্ণিমা",
+    "full_moon_in_other": "{days} দিনে পূর্ণিমা"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "কার্ডের শিরোনাম",
+    "placeholder_title": "জ্যোতির্বিজ্ঞানের সূর্য ও চাঁদ",
+    "sun_entity": "সূর্য সত্তা",
+    "moon_entity": "চাঁদ সত্তা (ঐচ্ছিক)",
+    "placeholder_moon_entity": "sensor.moon_phase (স্বয়ংক্রিয়)",
+    "moon_texture": "মুন টেক্সচার ইউআরএল (ভেক্টরের জন্য অন্তর্নির্মিত / 'কোনটিই নয়')",
+    "sun_texture": "সান টেক্সচার ইউআরএল (ভেক্টরের জন্য অন্তর্নির্মিত / 'কোনটিই নয়')",
+    "earth_texture": "আর্থ হরাইজন টেক্সচার ইউআরএল (ভেক্টরের জন্য অন্তর্নির্মিত / 'কোনটি নয়')",
+    "default_view": "ডিফল্ট ভিউ",
+    "view_both_combined": "উভয় (সূর্য ও চাঁদ)",
+    "view_sun_only": "শুধুমাত্র সূর্য",
+    "view_moon_only": "শুধু চাঁদ",
+    "show_view_switcher": "ভিউ সুইচার দেখান",
+    "show_heading_switcher": "শিরোনাম সুইচার দেখান",
+    "default_heading": "ডিফল্ট দেখার শিরোনাম (0° উত্তর, 180° দক্ষিণ)",
+    "show_milestones": "মাইলস্টোন দেখান (উত্থান/সেট)",
+    "show_stars": "রাতের তারা দেখান",
+    "show_constellations": "প্রকল্প বাস্তব নক্ষত্রপুঞ্জ",
+    "show_constellation_lines": "নক্ষত্র রেখা",
+    "show_astronomical_events": "জ্যোতির্বিদ্যা ইভেন্ট ফিতা",
+    "show_aurora": "অরোরাস দেখান (উত্তর / দক্ষিণ আলো)",
+    "aurora_demo_mode": "অরোরা ডেমো মোড (পরীক্ষা)",
+    "aurora_entity": "অরোরা সত্তা (ঐচ্ছিক / স্বয়ংক্রিয়)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
+    "new_moon": "অমাবস্যা",
+    "waxing_crescent": "ওয়াক্সিং ক্রিসেন্ট",
+    "first_quarter": "প্রথম কোয়ার্টার",
     "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "full_moon": "পূর্ণিমা",
+    "waning_gibbous": "ওয়েনিং গিবস",
+    "last_quarter": "শেষ কোয়ার্টার",
+    "waning_crescent": "ক্ষয়প্রাপ্ত ক্রিসেন্ট"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "বিগ ডিপার (উর্সা মেজর)",
+      "label": "বিগ ডিপার"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "লিটল ডিপার এবং পোলারিস",
+      "label": "লিটল ডিপার"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "ক্যাসিওপিয়া",
+      "label": "ক্যাসিওপিয়া"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "ওরিয়ন নক্ষত্রপুঞ্জ",
+      "label": "ওরিয়ন"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "গ্রীষ্মকালীন ত্রিভুজ এবং সিগনাস",
+      "label": "গ্রীষ্ম ত্রিভুজ"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "বৃষ এবং প্লিয়েডস (সাত বোন)",
+      "label": "বৃষ এবং প্লিয়েডস"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "মিথুন",
+      "label": "মিথুন"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "লিও",
+      "label": "লিও"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "ক্যানিস মেজর (সিরিয়াস)",
+      "label": "সিরিয়াস (ক্যানিস মেজর)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "পেগাসাস",
+      "label": "পেগাসাস"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "সাউদার্ন ক্রস (Crux)",
+      "label": "সাউদার্ন ক্রস"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "শুক্র (সন্ধ্যার তারা)",
+      "label": "শুক্র"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "বৃহস্পতি",
+      "label": "বৃহস্পতি"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "মঙ্গল (লাল গ্রহ)",
+      "label": "মঙ্গল"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "মার্চ বিষুব",
+    "june_solstice": "জুন অয়নকাল",
+    "september_equinox": "সেপ্টেম্বর বিষুব",
+    "december_solstice": "ডিসেম্বর অয়নকাল"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
+    "quadrantids": "চতুর্ভুজ",
+    "lyrids": "লিরিডস",
     "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "perseids": "পারসিডস",
+    "orionids": "অরিওনিডস",
+    "leonids": "লিওনিডস",
+    "geminids": "জেমিনিডস",
+    "ursids": "উরসিডস"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "মোট সূর্যগ্রহণ",
+      "partial_lunar": "আংশিক চন্দ্রগ্রহণ",
+      "annular_solar": "বৃত্তাকার সূর্যগ্রহণ",
+      "great_total_solar": "গ্রেট মোট সূর্যগ্রহণ",
+      "total_lunar_new_year": "মোট চন্দ্রগ্রহণ (নববর্ষ)",
+      "total_lunar": "মোট চন্দ্রগ্রহণ"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "ইউরোপ/গ্রিনল্যান্ড/স্পেন",
+      "pacific_americas_europe": "প্রশান্ত মহাসাগর / আমেরিকা / ইউরোপ",
+      "south_america_antarctica": "দক্ষিণ আমেরিকা/অ্যান্টার্কটিকা",
+      "mediterranean_north_africa_egypt": "ভূমধ্যসাগর/উত্তর আফ্রিকা/মিশর",
+      "globally_visible": "বিশ্বব্যাপী দৃশ্যমান",
+      "australia_new_zealand": "অস্ট্রেলিয়া/নিউজিল্যান্ড",
+      "europe_africa_asia": "ইউরোপ/আফ্রিকা/এশিয়া",
+      "americas_europe_africa": "আমেরিকা / ইউরোপ / আফ্রিকা"
     }
   }
 }

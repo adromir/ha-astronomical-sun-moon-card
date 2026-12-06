@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "Астрономічні сонце та місяць",
+    "view_both": "Обидва",
+    "view_sun": "сонце",
+    "view_moon": "Місяць",
+    "sunrise": "Схід сонця",
+    "solar_noon": "Сонячний полудень",
+    "sunset": "Захід сонця",
+    "sun_elevation": "Висота Сонця",
+    "azimuth_direction": "Азимут / Напрямок",
+    "heading": "Заголовок",
+    "above_horizon": "Над горизонтом",
+    "below_horizon": "Під горизонтом",
+    "daylight_remaining": "Залишається денне світло",
+    "illumination": "освітлення",
+    "illuminated": "Освітлений",
+    "moon_age": "Місячний вік",
+    "days": "днів",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "днів віку",
+    "next_full_moon": "Наступний повний місяць",
+    "full_moon_in": "Повний місяць в",
+    "new_moon_in": "Молодий місяць в",
+    "north": "північ",
+    "east": "схід",
+    "south": "Південь",
+    "west": "Захід",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "active": "активний",
+    "visibility": "Видимість",
+    "today": "Сьогодні!",
+    "in_days": "через {days} днів",
+    "peak_today": "Пік сьогодні!",
+    "peak_in_days": "Пік у {days} днів",
+    "active_peak_in": "Активний (пік через {days} днів)",
+    "meteor_shower": "Метеоритний дощ",
+    "aurora_borealis": "Полярне сяйво",
+    "aurora_australis": "Австралійське сяйво",
+    "pan_left": "Панорамування вліво",
+    "pan_right": "Панорамування вправо",
+    "days_one": "день",
+    "in_days_one": "через {days} день",
+    "full_moon_in_one": "Повний місяць через {days} день",
+    "full_moon_in_other": "Повний місяць через {days} днів"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
+    "title": "Назва картки",
+    "placeholder_title": "Астрономічні сонце та місяць",
     "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "moon_entity": "Сутність місяця (необов'язково)",
+    "placeholder_moon_entity": "sensor.moon_phase (авто)",
+    "moon_texture": "URL-адреса місячної текстури (вбудована / «немає» для вектора)",
+    "sun_texture": "URL-адреса сонячної текстури (вбудована / «немає» для вектора)",
+    "earth_texture": "URL-адреса текстури Earth Horizon (вбудована / «немає» для вектора)",
+    "default_view": "Перегляд за умовчанням",
+    "view_both_combined": "Обидва (Сонце і Місяць)",
+    "view_sun_only": "Тільки сонце",
+    "view_moon_only": "Тільки місяць",
+    "show_view_switcher": "Показати перемикач переглядів",
+    "show_heading_switcher": "Показати перемикач заголовків",
+    "default_heading": "Напрям огляду за замовчуванням (0° північ, 180° південь)",
+    "show_milestones": "Показати віхи (підйом/захід)",
+    "show_stars": "Шоу Нічні зірки",
+    "show_constellations": "Проект Реальні сузір'я",
+    "show_constellation_lines": "Лінії сузір'я",
+    "show_astronomical_events": "Стрічка астрономічних подій",
+    "show_aurora": "Показати полярні сяйва (північне / південне сяйво)",
+    "aurora_demo_mode": "Демонстраційний режим Aurora (тестовий)",
+    "aurora_entity": "Aurora Entity (опціонально / автоматично)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "Молодик",
+    "waxing_crescent": "Зростаючий півмісяць",
+    "first_quarter": "Перша чверть",
+    "waxing_gibbous": "Восковий Гіббус",
+    "full_moon": "повний місяць",
+    "waning_gibbous": "Згасаючий Гіббус",
+    "last_quarter": "Остання чверть",
+    "waning_crescent": "Згасаючий півмісяць"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Велика Ведмедиця (Велика Ведмедиця)",
+      "label": "Велика Ведмедиця"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "Мала Ведмедиця та Полярна зоря",
+      "label": "Мала Ведмедиця"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "Кассіопея",
+      "label": "Кассіопея"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "Сузір'я Оріон",
+      "label": "Оріон"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Літній трикутник і лебідь",
+      "label": "Літній трикутник"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Телець і Плеяди (Сім сестер)",
+      "label": "Телець і Плеяди"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "Близнюки",
+      "label": "Близнюки"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "Лео",
+      "label": "Лео"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "Великий пес (Сіріус)",
+      "label": "Сіріус (Великий пес)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "Пегас",
+      "label": "Пегас"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Південний хрест (Crux)",
+      "label": "Південний Хрест"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "Венера (Вечірня зірка)",
+      "label": "Венера"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "Юпітер",
+      "label": "Юпітер"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "Марс (Червона планета)",
+      "label": "Марс"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Березневе рівнодення",
+    "june_solstice": "Червневе сонцестояння",
+    "september_equinox": "Вересневе рівнодення",
+    "december_solstice": "Грудневе сонцестояння"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
-    "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "quadrantids": "Квадрантиди",
+    "lyrids": "Ліриди",
+    "eta_aquariids": "Ета-Акваріди",
+    "perseids": "Персеїди",
+    "orionids": "Оріоніди",
+    "leonids": "Леоніди",
+    "geminids": "Гемініди",
+    "ursids": "Урсиди"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Повне сонячне затемнення",
+      "partial_lunar": "Часткове місячне затемнення",
+      "annular_solar": "Кільцеподібне сонячне затемнення",
+      "great_total_solar": "Велике повне сонячне затемнення",
+      "total_lunar_new_year": "Повне місячне затемнення (Новий рік)",
+      "total_lunar": "Повне місячне затемнення"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Європа / Гренландія / Іспанія",
+      "pacific_americas_europe": "Тихий океан / Америка / Європа",
+      "south_america_antarctica": "Південна Америка / Антарктида",
+      "mediterranean_north_africa_egypt": "Середземномор'я / Північна Африка / Єгипет",
+      "globally_visible": "Глобально видимий",
+      "australia_new_zealand": "Австралія / Нова Зеландія",
+      "europe_africa_asia": "Європа / Африка / Азія",
+      "americas_europe_africa": "Америка / Європа / Африка"
     }
   }
 }

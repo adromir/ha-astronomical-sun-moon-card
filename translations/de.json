@@ -45,7 +45,11 @@
     "aurora_borealis": "Aurora Borealis (Nordlicht)",
     "aurora_australis": "Aurora Australis (Südlicht)",
     "pan_left": "Nach links schwenken",
-    "pan_right": "Nach rechts schwenken"
+    "pan_right": "Nach rechts schwenken",
+    "days_one": "Tag",
+    "in_days_one": "in {days} Tag",
+    "full_moon_in_one": "Vollmond in {days} Tag",
+    "full_moon_in_other": "Vollmond in {days} Tagen"
   },
   "editor": {
     "title": "Kartentitel",

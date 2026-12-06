@@ -45,7 +45,11 @@
     "aurora_borealis": "Aurora Borealis (Cahaya Utara)",
     "aurora_australis": "Aurora Australis (Cahaya Selatan)",
     "pan_left": "Geser ke Kiri",
-    "pan_right": "Geser ke Kanan"
+    "pan_right": "Geser ke Kanan",
+    "days_one": "hari",
+    "in_days_one": "dlm {days} hari",
+    "full_moon_in_one": "Purnama dlm {days} hari",
+    "full_moon_in_other": "Purnama dlm {days} hari"
   },
   "editor": {
     "title": "Judul Kartu",

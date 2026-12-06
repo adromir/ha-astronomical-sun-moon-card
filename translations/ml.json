@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
-    "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "title": "ജ്യോതിശാസ്ത്രപരമായ സൂര്യനും ചന്ദ്രനും",
+    "view_both": "രണ്ടും",
+    "view_sun": "സൂര്യൻ",
+    "view_moon": "ചന്ദ്രൻ",
+    "sunrise": "സൂര്യോദയം",
+    "solar_noon": "സോളാർ നൂൺ",
+    "sunset": "സൂര്യാസ്തമയം",
+    "sun_elevation": "സൂര്യൻ എലവേഷൻ",
+    "azimuth_direction": "അസിമുത്ത് / ദിശ",
+    "heading": "തലക്കെട്ട്",
+    "above_horizon": "ചക്രവാളത്തിന് മുകളിൽ",
+    "below_horizon": "ചക്രവാളത്തിന് താഴെ",
+    "daylight_remaining": "പകൽ വെളിച്ചം അവശേഷിക്കുന്നു",
+    "illumination": "പ്രകാശം",
+    "illuminated": "പ്രകാശിച്ചു",
+    "moon_age": "ചന്ദ്രയുഗം",
+    "days": "ദിവസങ്ങൾ",
+    "days_short": "ഡി",
+    "days_old": "ദിവസങ്ങളുടെ പ്രായം",
+    "next_full_moon": "അടുത്ത പൂർണ്ണ ചന്ദ്രൻ",
+    "full_moon_in": "പൂർണ്ണ ചന്ദ്രൻ അകത്ത്",
+    "new_moon_in": "അമാവാസി",
+    "north": "വടക്ക്",
+    "east": "കിഴക്ക്",
+    "south": "തെക്ക്",
+    "west": "പടിഞ്ഞാറ്",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
-    "aurora_borealis": "Aurora Borealis",
-    "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "active": "സജീവമാണ്",
+    "visibility": "ദൃശ്യപരത",
+    "today": "ഇന്ന്!",
+    "in_days": "{days} ദിവസത്തിനുള്ളിൽ",
+    "peak_today": "ഇന്ന് ഏറ്റവും ഉയർന്നത്!",
+    "peak_in_days": "17d-ൽ കൊടുമുടി {days}",
+    "active_peak_in": "സജീവം (17d-ൽ ഏറ്റവും ഉയർന്നത്) {days}",
+    "meteor_shower": "ഉൽക്കാവർഷം",
+    "aurora_borealis": "അറോറ ബൊറിയാലിസ്",
+    "aurora_australis": "അറോറ ഓസ്ട്രലിസ്",
+    "pan_left": "ഇടത്തേക്ക് പാൻ ചെയ്യുക",
+    "pan_right": "വലത്തേക്ക് പാൻ ചെയ്യുക",
+    "days_one": "ദിവസം",
+    "in_days_one": "{days} ദിവസത്തിനുള്ളിൽ",
+    "full_moon_in_one": "{days} ദിവസത്തിനുള്ളിൽ പൂർണ്ണചന്ദ്രൻ",
+    "full_moon_in_other": "{days} ദിവസത്തിനുള്ളിൽ പൂർണ്ണചന്ദ്രൻ"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "കാർഡ് ശീർഷകം",
+    "placeholder_title": "ജ്യോതിശാസ്ത്രപരമായ സൂര്യനും ചന്ദ്രനും",
+    "sun_entity": "സൺ എൻ്റിറ്റി",
+    "moon_entity": "മൂൺ എൻ്റിറ്റി (ഓപ്ഷണൽ)",
+    "placeholder_moon_entity": "sensor.moon_phase (ഓട്ടോ)",
+    "moon_texture": "മൂൺ ടെക്‌സ്‌ചർ URL (വെക്‌ടറിനായി ബിൽറ്റ്-ഇൻ / 'ഒന്നുമില്ല')",
+    "sun_texture": "സൺ ടെക്‌സ്‌ചർ യുആർഎൽ (വെക്‌ടറിനായി ബിൽറ്റ്-ഇൻ / 'ഒന്നുമില്ല')",
+    "earth_texture": "എർത്ത് ഹൊറൈസൺ ടെക്‌സ്‌ചർ URL (വെക്‌ടറിനായി ബിൽറ്റ്-ഇൻ / 'ഒന്നുമില്ല')",
+    "default_view": "ഡിഫോൾട്ട് കാഴ്ച",
+    "view_both_combined": "രണ്ടും (സൂര്യനും ചന്ദ്രനും)",
+    "view_sun_only": "സൂര്യൻ മാത്രം",
+    "view_moon_only": "ചന്ദ്രൻ മാത്രം",
+    "show_view_switcher": "കാഴ്ച സ്വിച്ചർ കാണിക്കുക",
+    "show_heading_switcher": "ഹെഡ്ഡിംഗ് സ്വിച്ചർ കാണിക്കുക",
+    "default_heading": "ഡിഫോൾട്ട് വ്യൂവിംഗ് ഹെഡ്ഡിംഗ് (0° വടക്ക്, 180° തെക്ക്)",
+    "show_milestones": "നാഴികക്കല്ലുകൾ കാണിക്കുക (ഉയർച്ച/സെറ്റ്)",
+    "show_stars": "രാത്രി നക്ഷത്രങ്ങൾ കാണിക്കുക",
+    "show_constellations": "പദ്ധതി യഥാർത്ഥ നക്ഷത്രസമൂഹങ്ങൾ",
+    "show_constellation_lines": "കോൺസ്റ്റലേഷൻ ലൈനുകൾ",
+    "show_astronomical_events": "ജ്യോതിശാസ്ത്ര സംഭവങ്ങൾ റിബൺ",
+    "show_aurora": "അറോറകൾ കാണിക്കുക (വടക്കൻ / തെക്കൻ ലൈറ്റുകൾ)",
+    "aurora_demo_mode": "അറോറ ഡെമോ മോഡ് (ടെസ്റ്റ്)",
+    "aurora_entity": "അറോറ എൻ്റിറ്റി (ഓപ്ഷണൽ / ഓട്ടോ)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "അമാവാസി",
+    "waxing_crescent": "വാക്സിംഗ് ക്രസൻ്റ്",
+    "first_quarter": "ആദ്യ പാദം",
+    "waxing_gibbous": "വാക്സിംഗ് ഗിബ്ബസ്",
+    "full_moon": "പൂർണ്ണ ചന്ദ്രൻ",
+    "waning_gibbous": "ക്ഷയിച്ചുപോകുന്ന ഗിബ്ബസ്",
+    "last_quarter": "അവസാന പാദം",
+    "waning_crescent": "ക്ഷയിക്കുന്ന ചന്ദ്രക്കല"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "ബിഗ് ഡിപ്പർ (ഉർസ മേജർ)",
+      "label": "ബിഗ് ഡിപ്പർ"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "ലിറ്റിൽ ഡിപ്പർ & പോളാരിസ്",
+      "label": "ലിറ്റിൽ ഡിപ്പർ"
     },
     "cassiopeia": {
-      "title": "Cassiopeia",
-      "label": "Cassiopeia"
+      "title": "കാസിയോപ്പിയ",
+      "label": "കാസിയോപ്പിയ"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "ഓറിയോൺ നക്ഷത്രസമൂഹം",
+      "label": "ഓറിയോൺ"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "വേനൽക്കാല ത്രികോണവും സിഗ്നസും",
+      "label": "വേനൽക്കാല ത്രികോണം"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "ടോറസ് & പ്ലിയേഡ്സ് (ഏഴ് സഹോദരിമാർ)",
+      "label": "ടോറസ് & പ്ലിയേഡ്സ്"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "മിഥുനം",
+      "label": "മിഥുനം"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "ലിയോ",
+      "label": "ലിയോ"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "കാനിസ് മേജർ (സിറിയസ്)",
+      "label": "സിറിയസ് (കാനിസ് മേജർ)"
     },
     "pegasus": {
-      "title": "Pegasus",
-      "label": "Pegasus"
+      "title": "പെഗാസസ്",
+      "label": "പെഗാസസ്"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "സതേൺ ക്രോസ് (ക്രക്സ്)",
+      "label": "സതേൺ ക്രോസ്"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "ശുക്രൻ (സായാഹ്ന നക്ഷത്രം)",
+      "label": "ശുക്രൻ"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "വ്യാഴം",
+      "label": "വ്യാഴം"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "ചൊവ്വ (ചുവന്ന ഗ്രഹം)",
+      "label": "ചൊവ്വ"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "മാർച്ച് വിഷുദിനം",
+    "june_solstice": "ജൂൺ അറുതി",
+    "september_equinox": "സെപ്റ്റംബർ വിഷുദിനം",
+    "december_solstice": "ഡിസംബർ സോളിസ്റ്റിസ്"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
-    "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "quadrantids": "ചതുർഭുജങ്ങൾ",
+    "lyrids": "ലിറിഡുകൾ",
+    "eta_aquariids": "ഈറ്റ അക്വാറിഡുകൾ",
+    "perseids": "പെർസീഡ്സ്",
+    "orionids": "ഓറിയോണിഡുകൾ",
+    "leonids": "ലിയോണിഡുകൾ",
+    "geminids": "ജെമിനിഡുകൾ",
+    "ursids": "ഉർസിഡുകൾ"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "സമ്പൂർണ സൂര്യഗ്രഹണം",
+      "partial_lunar": "ഭാഗിക ചന്ദ്രഗ്രഹണം",
+      "annular_solar": "വാർഷിക സൂര്യഗ്രഹണം",
+      "great_total_solar": "മഹത്തായ സമ്പൂർണ സൂര്യഗ്രഹണം",
+      "total_lunar_new_year": "സമ്പൂർണ്ണ ചന്ദ്രഗ്രഹണം (പുതുവർഷം)",
+      "total_lunar": "സമ്പൂർണ ചന്ദ്രഗ്രഹണം"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "യൂറോപ്പ് / ഗ്രീൻലാൻഡ് / സ്പെയിൻ",
+      "pacific_americas_europe": "പസഫിക് / അമേരിക്ക / യൂറോപ്പ്",
+      "south_america_antarctica": "തെക്കേ അമേരിക്ക / അൻ്റാർട്ടിക്ക",
+      "mediterranean_north_africa_egypt": "മെഡിറ്ററേനിയൻ / വടക്കേ ആഫ്രിക്ക / ഈജിപ്ത്",
+      "globally_visible": "ആഗോളതലത്തിൽ ദൃശ്യമാണ്",
+      "australia_new_zealand": "ഓസ്ട്രേലിയ / ന്യൂസിലാൻഡ്",
+      "europe_africa_asia": "യൂറോപ്പ് / ആഫ്രിക്ക / ഏഷ്യ",
+      "americas_europe_africa": "അമേരിക്ക / യൂറോപ്പ് / ആഫ്രിക്ക"
     }
   }
 }

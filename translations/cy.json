@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "Haul a Lleuad Seryddol",
+    "view_both": "Y ddau",
+    "view_sun": "Haul",
+    "view_moon": "Lleuad",
+    "sunrise": "Codiad yr haul",
+    "solar_noon": "Hanner dydd solar",
+    "sunset": "Machlud",
+    "sun_elevation": "Dyrchafiad Haul",
+    "azimuth_direction": "Asimuth / Cyfeiriad",
+    "heading": "Pennawd",
+    "above_horizon": "Uwchben y gorwel",
+    "below_horizon": "O dan y gorwel",
+    "daylight_remaining": "Golau dydd yn weddill",
+    "illumination": "Goleuo",
+    "illuminated": "Goleuedig",
+    "moon_age": "Oes y Lleuad",
+    "days": "dyddiau",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "dyddiau oed",
+    "next_full_moon": "Lleuad Lawn nesaf",
+    "full_moon_in": "Lleuad lawn i mewn",
+    "new_moon_in": "Lleuad newydd i mewn",
+    "north": "Gogledd",
+    "east": "Dwyrain",
+    "south": "De",
+    "west": "Gorllewin",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,78 +34,82 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
+    "active": "gweithgar",
+    "visibility": "Gwelededd",
+    "today": "Heddiw!",
+    "in_days": "mewn {days} diwrnod",
+    "peak_today": "Uchafbwynt Heddiw!",
+    "peak_in_days": "Uchafbwynt yn 17d {days}",
+    "active_peak_in": "Actif (uchaf mewn 17d) {days}",
+    "meteor_shower": "Cawod Meteor",
     "aurora_borealis": "Aurora Borealis",
     "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "pan_left": "Tremio Chwith",
+    "pan_right": "Pan Iawn",
+    "days_one": "dydd",
+    "in_days_one": "mewn {days} diwrnod",
+    "full_moon_in_one": "Lleuad llawn mewn {days} diwrnod",
+    "full_moon_in_other": "Lleuad llawn mewn {days} diwrnod"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
+    "title": "Teitl y Cerdyn",
+    "placeholder_title": "Haul a Lleuad Seryddol",
+    "sun_entity": "Endid Haul",
+    "moon_entity": "Endid lleuad (dewisol)",
     "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "moon_texture": "URL Gwead y Lleuad (wedi'i gynnwys / 'dim' ar gyfer fector)",
+    "sun_texture": "URL Gwead Haul (wedi'i gynnwys / 'dim' ar gyfer fector)",
+    "earth_texture": "URL Gwead Earth Horizon (wedi'i gynnwys / 'dim' ar gyfer fector)",
+    "default_view": "Golwg ddiofyn",
+    "view_both_combined": "Y ddau (Haul a Lleuad)",
+    "view_sun_only": "Haul yn Unig",
+    "view_moon_only": "Lleuad yn Unig",
+    "show_view_switcher": "Dangos View Switcher",
+    "show_heading_switcher": "Dangos Pennawd Switcher",
+    "default_heading": "Pennawd Gweld Rhagosodedig (0° Gogledd, 180° De)",
+    "show_milestones": "Dangos Cerrig Milltir (Codiad/Gosod)",
+    "show_stars": "Dangos Sêr y Nos",
+    "show_constellations": "Prosiect Consserau Go Iawn",
+    "show_constellation_lines": "Llinellau Constellation",
+    "show_astronomical_events": "Rhuban Digwyddiadau Seryddol",
+    "show_aurora": "Dangos Auroras (Goleuadau Gogleddol / Deheuol)",
+    "aurora_demo_mode": "Modd Demo Aurora (Prawf)",
+    "aurora_entity": "Endid Aurora (dewisol / ceir)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
+    "new_moon": "Lleuad Newydd",
+    "waxing_crescent": "Cilgant Cwyr",
+    "first_quarter": "Chwarter Cyntaf",
     "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "full_moon": "Lleuad Llawn",
+    "waning_gibbous": "Gwanu Gibbous",
+    "last_quarter": "Chwarter diweddaf",
+    "waning_crescent": "Cilgant Waning"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Trochwr Mawr (Ursa Major)",
+      "label": "Trochwr Mawr"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "Trochwr Bach a Polaris",
+      "label": "Trochwr Bach"
     },
     "cassiopeia": {
       "title": "Cassiopeia",
       "label": "Cassiopeia"
     },
     "orion": {
-      "title": "Orion Constellation",
+      "title": "Constellation Orion",
       "label": "Orion"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Triongl Haf & Cygnus",
+      "label": "Triongl yr Haf"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Taurus & Pleiades (Saith Chwaer)",
+      "label": "Taurus a Pleiades"
     },
     "gemini": {
       "title": "Gemini",
@@ -124,58 +128,58 @@
       "label": "Pegasus"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Croes y De (Crux)",
+      "label": "Croes Ddeheuol"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
+      "title": "Venus (Seren yr Hwyr)",
       "label": "Venus"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "Iau",
+      "label": "Iau"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
-      "label": "Mars"
+      "title": "Mars (Planed Goch)",
+      "label": "Mawrth"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Cyhydnos Mawrth",
+    "june_solstice": "Heuldro Mehefin",
+    "september_equinox": "Cyhydnos Medi",
+    "december_solstice": "Heuldro Rhagfyr"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
+    "quadrantids": "Cwadrantids",
     "lyrids": "Lyrids",
     "eta_aquariids": "Eta Aquariids",
     "perseids": "Perseids",
-    "orionids": "Orionids",
+    "orionids": "Orionidau",
     "leonids": "Leonids",
     "geminids": "Geminids",
     "ursids": "Ursids"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Cyfanswm Solar Eclipse",
+      "partial_lunar": "Rhannol Lunar Eclipse",
+      "annular_solar": "Eclipse Solar Annular",
+      "great_total_solar": "Great Cyfanswm Solar Eclipse",
+      "total_lunar_new_year": "Cyfanswm Lunar Eclipse (Blwyddyn Newydd)",
+      "total_lunar": "Cyfanswm Lunar Eclipse"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Ewrop / Ynys Las / Sbaen",
+      "pacific_americas_europe": "Môr Tawel / America / Ewrop",
+      "south_america_antarctica": "De America/Antarctica",
+      "mediterranean_north_africa_egypt": "Môr y Canoldir / Gogledd Affrica / yr Aifft",
+      "globally_visible": "Yn weladwy yn fyd-eang",
+      "australia_new_zealand": "Awstralia / Seland Newydd",
+      "europe_africa_asia": "Ewrop / Affrica / Asia",
+      "americas_europe_africa": "America / Ewrop / Affrica"
     }
   }
 }

@@ -1,31 +1,31 @@
 {
   "card": {
-    "title": "Astronomical Sun & Moon",
-    "view_both": "Both",
-    "view_sun": "Sun",
-    "view_moon": "Moon",
-    "sunrise": "Sunrise",
-    "solar_noon": "Solar Noon",
-    "sunset": "Sunset",
-    "sun_elevation": "Sun Elevation",
-    "azimuth_direction": "Azimuth / Direction",
-    "heading": "Heading",
-    "above_horizon": "Above horizon",
-    "below_horizon": "Below horizon",
-    "daylight_remaining": "Daylight remaining",
-    "illumination": "Illumination",
-    "illuminated": "Illuminated",
-    "moon_age": "Moon Age",
-    "days": "days",
+    "title": "Astronomik Güneş ve Ay",
+    "view_both": "Her ikisi de",
+    "view_sun": "Güneş",
+    "view_moon": "Ay",
+    "sunrise": "Gündoğumu",
+    "solar_noon": "Güneş Öğlesi",
+    "sunset": "Gün batımı",
+    "sun_elevation": "Güneş Yüksekliği",
+    "azimuth_direction": "Azimut / Yön",
+    "heading": "Başlık",
+    "above_horizon": "Ufkun üstünde",
+    "below_horizon": "Ufkun altında",
+    "daylight_remaining": "Kalan gün ışığı",
+    "illumination": "Aydınlatma",
+    "illuminated": "Aydınlatılmış",
+    "moon_age": "Ay Çağı",
+    "days": "günler",
     "days_short": "d",
-    "days_old": "days age",
-    "next_full_moon": "Next Full Moon",
-    "full_moon_in": "Full moon in",
-    "new_moon_in": "New moon in",
-    "north": "North",
-    "east": "East",
-    "south": "South",
-    "west": "West",
+    "days_old": "gün yaşı",
+    "next_full_moon": "Sonraki Dolunay",
+    "full_moon_in": "Dolunay",
+    "new_moon_in": "Yeni ay",
+    "north": "Kuzey",
+    "east": "Doğu",
+    "south": "Güney",
+    "west": "Batı",
     "n_short": "N",
     "ne_short": "NE",
     "e_short": "E",
@@ -34,148 +34,152 @@
     "sw_short": "SW",
     "w_short": "W",
     "nw_short": "NW",
-    "active": "active",
-    "visibility": "Visibility",
-    "today": "Today!",
-    "in_days": "in {days} days",
-    "peak_today": "Peak Today!",
-    "peak_in_days": "Peak in {days}d",
-    "active_peak_in": "Active (Peak in {days}d)",
-    "meteor_shower": "Meteor Shower",
+    "active": "aktif",
+    "visibility": "Görünürlük",
+    "today": "Bugün!",
+    "in_days": "{days} gün içinde",
+    "peak_today": "Bugün Zirve!",
+    "peak_in_days": "{days}. günde zirve",
+    "active_peak_in": "Aktif ({days} günde zirve)",
+    "meteor_shower": "Meteor Yağmuru",
     "aurora_borealis": "Aurora Borealis",
     "aurora_australis": "Aurora Australis",
-    "pan_left": "Pan Left",
-    "pan_right": "Pan Right"
+    "pan_left": "Sola Kaydır",
+    "pan_right": "Sağa Kaydır",
+    "days_one": "gün",
+    "in_days_one": "{days} gün içinde",
+    "full_moon_in_one": "{days} gün sonra dolunay",
+    "full_moon_in_other": "{days} gün sonra dolunay"
   },
   "editor": {
-    "title": "Card Title",
-    "placeholder_title": "Astronomical Sun & Moon",
-    "sun_entity": "Sun Entity",
-    "moon_entity": "Moon Entity (optional)",
-    "placeholder_moon_entity": "sensor.moon_phase (auto)",
-    "moon_texture": "Moon Texture URL (built-in / 'none' for vector)",
-    "sun_texture": "Sun Texture URL (built-in / 'none' for vector)",
-    "earth_texture": "Earth Horizon Texture URL (built-in / 'none' for vector)",
-    "default_view": "Default View",
-    "view_both_combined": "Both (Sun & Moon)",
-    "view_sun_only": "Sun Only",
-    "view_moon_only": "Moon Only",
-    "show_view_switcher": "Show View Switcher",
-    "show_heading_switcher": "Show Heading Switcher",
-    "default_heading": "Default Viewing Heading (0° North, 180° South)",
-    "show_milestones": "Show Milestones (Rise/Set)",
-    "show_stars": "Show Night Stars",
-    "show_constellations": "Project Real Constellations",
-    "show_constellation_lines": "Constellation Lines",
-    "show_astronomical_events": "Astronomical Events Ribbon",
-    "show_aurora": "Show Auroras (Northern / Southern Lights)",
-    "aurora_demo_mode": "Aurora Demo Mode (Test)",
-    "aurora_entity": "Aurora Entity (optional / auto)"
+    "title": "Kart Başlığı",
+    "placeholder_title": "Astronomik Güneş ve Ay",
+    "sun_entity": "Güneş Varlığı",
+    "moon_entity": "Ay Varlığı (isteğe bağlı)",
+    "placeholder_moon_entity": "sensör.moon_phase (otomatik)",
+    "moon_texture": "Ay Dokusu URL'si (yerleşik / vektör için 'yok')",
+    "sun_texture": "Güneş Dokusu URL'si (yerleşik / vektör için 'yok')",
+    "earth_texture": "Earth Horizon Doku URL'si (yerleşik / vektör için 'yok')",
+    "default_view": "Varsayılan Görünüm",
+    "view_both_combined": "Her ikisi de (Güneş ve Ay)",
+    "view_sun_only": "Yalnızca Güneş",
+    "view_moon_only": "Yalnızca Ay",
+    "show_view_switcher": "Görünüm Değiştiriciyi Göster",
+    "show_heading_switcher": "Başlık Değiştiriciyi Göster",
+    "default_heading": "Varsayılan Görüntüleme Yönü (0° Kuzey, 180° Güney)",
+    "show_milestones": "Kilometre Taşlarını Göster (Yükseliş/Ayar)",
+    "show_stars": "Gece Yıldızlarını Göster",
+    "show_constellations": "Gerçek Takımyıldızları Projesi",
+    "show_constellation_lines": "Takımyıldız Çizgileri",
+    "show_astronomical_events": "Astronomik Olaylar Şeridi",
+    "show_aurora": "Auroraları Göster (Kuzey / Güney Işıkları)",
+    "aurora_demo_mode": "Aurora Demo Modu (Test)",
+    "aurora_entity": "Aurora Entity (isteğe bağlı / otomatik)"
   },
   "phases": {
-    "new_moon": "New Moon",
-    "waxing_crescent": "Waxing Crescent",
-    "first_quarter": "First Quarter",
-    "waxing_gibbous": "Waxing Gibbous",
-    "full_moon": "Full Moon",
-    "waning_gibbous": "Waning Gibbous",
-    "last_quarter": "Last Quarter",
-    "waning_crescent": "Waning Crescent"
+    "new_moon": "Yeni Ay",
+    "waxing_crescent": "Ağda Hilal",
+    "first_quarter": "İlk Çeyrek",
+    "waxing_gibbous": "Ağdalı Kambur",
+    "full_moon": "Dolunay",
+    "waning_gibbous": "Zayıflayan Kambur Kambur",
+    "last_quarter": "Son Çeyrek",
+    "waning_crescent": "Azalan Hilal"
   },
   "constellations": {
     "ursa_major": {
-      "title": "Big Dipper (Ursa Major)",
-      "label": "Big Dipper"
+      "title": "Büyük Kepçe (Ursa Major)",
+      "label": "Büyük Kepçe"
     },
     "ursa_minor": {
-      "title": "Little Dipper & Polaris",
-      "label": "Little Dipper"
+      "title": "Küçük Kepçe ve Polaris",
+      "label": "Küçük Kepçe"
     },
     "cassiopeia": {
       "title": "Cassiopeia",
       "label": "Cassiopeia"
     },
     "orion": {
-      "title": "Orion Constellation",
-      "label": "Orion"
+      "title": "Orion Takımyıldızı",
+      "label": "Avcı"
     },
     "summer_triangle": {
-      "title": "Summer Triangle & Cygnus",
-      "label": "Summer Triangle"
+      "title": "Yaz Üçgeni ve Kuğu",
+      "label": "Yaz Üçgeni"
     },
     "taurus_pleiades": {
-      "title": "Taurus & Pleiades (Seven Sisters)",
-      "label": "Taurus & Pleiades"
+      "title": "Boğa ve Ülker (Yedi Kız Kardeş)",
+      "label": "Boğa ve Ülker"
     },
     "gemini": {
-      "title": "Gemini",
-      "label": "Gemini"
+      "title": "İkizler",
+      "label": "İkizler"
     },
     "leo": {
-      "title": "Leo",
-      "label": "Leo"
+      "title": "Aslan",
+      "label": "Aslan"
     },
     "canis_major": {
-      "title": "Canis Major (Sirius)",
-      "label": "Sirius (Canis Major)"
+      "title": "Büyük Köpek (Sirius)",
+      "label": "Sirius (Köpek Binbaşı)"
     },
     "pegasus": {
       "title": "Pegasus",
       "label": "Pegasus"
     },
     "crux": {
-      "title": "Southern Cross (Crux)",
-      "label": "Southern Cross"
+      "title": "Güney Haçı (Crux)",
+      "label": "Güney Haçı"
     }
   },
   "planets": {
     "venus": {
-      "title": "Venus (Evening Star)",
-      "label": "Venus"
+      "title": "Venüs (Akşam Yıldızı)",
+      "label": "Venüs"
     },
     "jupiter": {
-      "title": "Jupiter",
-      "label": "Jupiter"
+      "title": "Jüpiter",
+      "label": "Jüpiter"
     },
     "mars": {
-      "title": "Mars (Red Planet)",
+      "title": "Mars (Kızıl Gezegen)",
       "label": "Mars"
     }
   },
   "solstices": {
-    "march_equinox": "March Equinox",
-    "june_solstice": "June Solstice",
-    "september_equinox": "September Equinox",
-    "december_solstice": "December Solstice"
+    "march_equinox": "Mart Ekinoksu",
+    "june_solstice": "Haziran Gündönümü",
+    "september_equinox": "Eylül Ekinoksu",
+    "december_solstice": "Aralık Gündönümü"
   },
   "meteor_showers": {
-    "quadrantids": "Quadrantids",
-    "lyrids": "Lyrids",
-    "eta_aquariids": "Eta Aquariids",
-    "perseids": "Perseids",
-    "orionids": "Orionids",
-    "leonids": "Leonids",
-    "geminids": "Geminids",
-    "ursids": "Ursids"
+    "quadrantids": "Çeyrekler",
+    "lyrids": "Şarkı Sözleri",
+    "eta_aquariids": "Eta Akvaryumları",
+    "perseids": "Perseidler",
+    "orionids": "Orionidler",
+    "leonids": "Leonidler",
+    "geminids": "Geminidler",
+    "ursids": "Ursidler"
   },
   "eclipses": {
     "types": {
-      "total_solar": "Total Solar Eclipse",
-      "partial_lunar": "Partial Lunar Eclipse",
-      "annular_solar": "Annular Solar Eclipse",
-      "great_total_solar": "Great Total Solar Eclipse",
-      "total_lunar_new_year": "Total Lunar Eclipse (New Year)",
-      "total_lunar": "Total Lunar Eclipse"
+      "total_solar": "Tam Güneş Tutulması",
+      "partial_lunar": "Parçalı Ay Tutulması",
+      "annular_solar": "Halkalı Güneş Tutulması",
+      "great_total_solar": "Büyük Tam Güneş Tutulması",
+      "total_lunar_new_year": "Tam Ay Tutulması (Yeni Yıl)",
+      "total_lunar": "Tam Ay Tutulması"
     },
     "regions": {
-      "europe_greenland_spain": "Europe / Greenland / Spain",
-      "pacific_americas_europe": "Pacific / Americas / Europe",
-      "south_america_antarctica": "South America / Antarctica",
-      "mediterranean_north_africa_egypt": "Mediterranean / North Africa / Egypt",
-      "globally_visible": "Globally visible",
-      "australia_new_zealand": "Australia / New Zealand",
-      "europe_africa_asia": "Europe / Africa / Asia",
-      "americas_europe_africa": "Americas / Europe / Africa"
+      "europe_greenland_spain": "Avrupa / Grönland / İspanya",
+      "pacific_americas_europe": "Pasifik / Amerika / Avrupa",
+      "south_america_antarctica": "Güney Amerika / Antarktika",
+      "mediterranean_north_africa_egypt": "Akdeniz / Kuzey Afrika / Mısır",
+      "globally_visible": "Küresel olarak görünür",
+      "australia_new_zealand": "Avustralya / Yeni Zelanda",
+      "europe_africa_asia": "Avrupa / Afrika / Asya",
+      "americas_europe_africa": "Amerika / Avrupa / Afrika"
     }
   }
 }

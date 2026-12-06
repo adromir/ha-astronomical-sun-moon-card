@@ -4,7 +4,7 @@
  * Visualizes real-time celestial trajectories, elevation, azimuth, milestones, and lunar phases.
  * 
  * Author: Adromir (https://github.com/adromir)
- * Version: 1.4.5
+ * Version: 1.4.6
  * License: MIT
  */
 
@@ -1775,52 +1775,52 @@
           c.stars.forEach(s => constellationStarIds.add(s.id));
         });
 
+        const placedBoxes = [];
         if (showConstellations) {
-          const placedBoxes = [];
           const candidates = [];
           Object.values(CONSTELLATIONS_CONFIG).forEach(c => {
             const horiz = equatorialToHorizontal(c.ra, c.dec, lstDeg, lat);
             if (horiz.alt <= 0) return;
             const pt = projectToDome(horiz.alt, horiz.az, heading);
-            if (!pt || pt.y >= horizonY - 4) return;
+            if (!pt || pt.y >= horizonY - 8) return;
             let minDx = 0, maxDx = 0, minDy = 0, maxDy = 0;
             c.stars.forEach(s => {
-              if (s.dx < minDx) minDx = s.dx;
-              if (s.dx > maxDx) maxDx = s.dx;
-              if (s.dy < minDy) minDy = s.dy;
-              if (s.dy > maxDy) maxDy = s.dy;
+              const r = s.r || 1.6;
+              if (s.dx - r < minDx) minDx = s.dx - r;
+              if (s.dx + r > maxDx) maxDx = s.dx + r;
+              if (s.dy - r < minDy) minDy = s.dy - r;
+              if (s.dy + r > maxDy) maxDy = s.dy + r;
             });
+            if (c.lines) {
+              c.lines.forEach(([x1, y1, x2, y2]) => {
+                minDx = Math.min(minDx, x1, x2);
+                maxDx = Math.max(maxDx, x1, x2);
+                minDy = Math.min(minDy, y1, y2);
+                maxDy = Math.max(maxDy, y1, y2);
+              });
+            }
             candidates.push({ c, alt: horiz.alt, pt, minDx, maxDx, minDy, maxDy });
           });
 
           // Prioritize higher-altitude constellations so prominent asterisms never get displaced
           candidates.sort((a, b) => b.alt - a.alt);
 
-          const shifts = [[0, 0], [14, 0], [-14, 0], [0, -12], [0, 12], [24, 0], [-24, 0]];
+          const pad = 14;
           candidates.forEach(({ c, pt, minDx, maxDx, minDy, maxDy }) => {
-            let chosen = null;
-            for (const [ox, oy] of shifts) {
-              const cx = pt.x + ox;
-              const cy = pt.y + oy;
-              const box = {
-                minX: cx + minDx - 5,
-                maxX: cx + maxDx + 5,
-                minY: cy + minDy - 5,
-                maxY: cy + maxDy + 5
-              };
-              if (box.minX < -10 || box.maxX > 490 || box.minY < -10 || box.maxY > horizonY + 14) continue;
-              const collides = placedBoxes.some(b =>
-                box.minX < b.maxX && box.maxX > b.minX && box.minY < b.maxY && box.maxY > b.minY
-              );
-              if (!collides) {
-                chosen = { cx, cy, box };
-                break;
-              }
-            }
-            if (!chosen) return;
-            placedBoxes.push(chosen.box);
-            const cx = chosen.cx;
-            const cy = chosen.cy;
+            const cx = pt.x;
+            const cy = pt.y;
+            const box = {
+              minX: cx + minDx - pad,
+              maxX: cx + maxDx + pad,
+              minY: cy + minDy - pad,
+              maxY: cy + maxDy + pad
+            };
+            if (box.minX < 4 || box.maxX > 476 || box.minY < 4 || box.maxY > horizonY - 8) return;
+            const collides = placedBoxes.some(b =>
+              box.minX < b.maxX && box.maxX > b.minX && box.minY < b.maxY && box.maxY > b.minY
+            );
+            if (collides) return;
+            placedBoxes.push(box);
 
             // Render iconic constellation connecting lines
             if (showConstLines && c.lines) {
@@ -1887,7 +1887,11 @@
           const horiz = equatorialToHorizontal(star.ra, star.dec, lstDeg, lat);
           if (horiz.alt <= 0) return;
           const pt = projectToDome(horiz.alt, horiz.az, heading);
-          if (pt && pt.y < horizonY) {
+          if (pt && pt.y < horizonY - 8) {
+            const insideConstellation = placedBoxes.some(b =>
+              pt.x >= b.minX && pt.x <= b.maxX && pt.y >= b.minY && pt.y <= b.maxY
+            );
+            if (insideConstellation) return;
             const r = Math.max(1.2, Math.min(2.8, (3.5 - (star.mag || 2.0) * 0.6))).toFixed(1);
             const shimIdx = landmarkShimmerStars.indexOf(star.id);
             const shimClass = (shimIdx >= 0) ? shimmerClassList[shimIdx % shimmerClassList.length] : '';
